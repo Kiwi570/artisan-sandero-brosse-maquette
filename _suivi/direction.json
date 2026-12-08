@@ -1,0 +1,21 @@
+{
+ "nom": "Coup de brosse",
+ "client": "Artisan Sandero",
+ "ambiance": "fresh, bright and reassuring",
+ "palette": "warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red",
+ "lumiere": "soft morning daylight with a clear sky",
+ "matieres": "terracotta roof tiles, zinc, slate, mineral render and painted wood",
+ "saison": "a dry spring morning",
+ "lieu": "a quiet residential street of detached houses north of Paris, unnamed",
+ "sujet": "a tidy pitched roof of a detached house",
+ "lieux_reels": [
+  "Taverny",
+  "Saint-Leu-la-Forêt",
+  "Ermont",
+  "Eaubonne",
+  "Cormeilles-en-Parisis",
+  "Belbeuf",
+  "Val-d'Oise"
+ ],
+ "lieu_du_client": []
+}

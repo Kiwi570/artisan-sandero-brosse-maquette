@@ -1,0 +1,17 @@
+{
+ "id": "20261207-212024-standard-cible-partiel",
+ "date": "2026-12-07T20:21:32.534Z",
+ "date_locale": "2026-12-07T21:21:32+01:00",
+ "niveau": "standard",
+ "pages": "/,/couverture,/zinguerie",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 8,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

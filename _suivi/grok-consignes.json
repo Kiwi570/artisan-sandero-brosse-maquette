@@ -1,0 +1,129 @@
+{
+  "client": "Artisan Sandero",
+  "activite": "bâtiment",
+  "direction": "Coup de brosse",
+  "date": "2026-12-07T19:22:14.139Z",
+  "images": [
+    {
+      "nom": "metier-peinture",
+      "fichier": "peinture-boiseries.png",
+      "page": "Accueil",
+      "emplacement": "index des métiers : peinture",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Close-up of freshly painted wooden window shutters in soft grey-green, a wide brush resting on the edge of a paint pot on the sill on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metier-charpente",
+      "fichier": "charpente-bois.png",
+      "page": "Accueil",
+      "emplacement": "index des métiers : charpente",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Clean finished work inside an attic with a traditional light-oak roof frame, rafters, purlins and new battens, clean swept floor, bare walls around, front view, soft even light with a warm highlight, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "couverture-isolation",
+      "fichier": "isolation-combles.png",
+      "page": "Couverture",
+      "emplacement": "isolation",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Clean finished work inside an attic under a pitched roof with thick rock wool insulation fitted neatly between wooden rafters, a roof window letting in daylight, bare walls around, front view, soft even light with a warm highlight, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-ouverture",
+      "fichier": "facades-ouverture.png",
+      "page": "Façades et peinture",
+      "emplacement": "ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "21:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Freshly rendered warm off-white facade of a detached house, fine scraped mineral render, the edge of a painted wooden window frame and a zinc downpipe on one side. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-ouverture",
+      "fichier": "facades-ouverture-portrait.png",
+      "page": "Façades et peinture",
+      "emplacement": "ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Freshly rendered warm off-white facade of a detached house, fine scraped mineral render, the edge of a painted wooden window frame and a zinc downpipe on one side. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-rouleau",
+      "fichier": "facade-rouleau.png",
+      "page": "Façades et peinture",
+      "emplacement": "peinture de façade",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Close-up of a paint roller laying a fresh coat of light warm-grey masonry paint on a smooth rendered wall, the wet and dry parts clearly visible on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "zinguerie-ouverture",
+      "fichier": "gouttiere-zinc.png",
+      "page": "Zinguerie et charpente",
+      "emplacement": "ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Macro view of a new natural zinc half-round gutter running under the lower edge of terracotta roof tiles, rain droplets pearling into round beads on the zinc, low grazing light, shallow depth of field. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "zinguerie-ouverture",
+      "fichier": "gouttiere-zinc-portrait.png",
+      "page": "Zinguerie et charpente",
+      "emplacement": "ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Macro view of a new natural zinc half-round gutter running under the lower edge of terracotta roof tiles, rain droplets pearling into round beads on the zinc, low grazing light, shallow depth of field. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "introuvable",
+      "fichier": "tuile-introuvable.png",
+      "page": "404",
+      "emplacement": "page introuvable",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single terracotta roof tile lying alone on a freshly mown lawn, seen from slightly above, soft morning light, a long shadow, playful and calm, nobody, no house in view. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, fresh, bright and reassuring mood, palette of warm stone white, zinc grey, slate blue-grey and terracotta, with a touch of signal red, soft morning daylight with a clear sky, tactile terracotta roof tiles, zinc, slate, mineral render and painted wood, set in a quiet residential street of detached houses north of Paris, unnamed on a dry spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

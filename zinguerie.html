@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="fr" data-v="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zinguerie et charpente : gouttières, chéneaux, charpente bois · Artisan Sandero</title>
+<meta name="description" content="Gouttières en zinc, aluminium, PVC ou acier galvanisé, chéneaux, noues et solins ; charpente bois, renforcement et traitements à Taverny.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://artisan-sandero-brosse-maquette.vercel.app/zinguerie">
+<style>:root{--fond:#f5f4f0;--texte:#1b232a;--voile-fond:#1b232a;--ouverture-fond:#1b232a;--menu-fond:#1b232a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/besley-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<style>@font-face{font-family:'Besley';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Besley secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
+<meta name="theme-color" content="#f5f4f0">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Artisan Sandero">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Zinguerie et charpente : gouttières, chéneaux, charpente bois · Artisan Sandero">
+<meta property="og:description" content="Gouttières en zinc, aluminium, PVC ou acier galvanisé, chéneaux, noues et solins ; charpente bois, renforcement et traitements à Taverny.">
+<meta property="og:url" content="https://artisan-sandero-brosse-maquette.vercel.app/zinguerie">
+<meta property="og:image" content="https://artisan-sandero-brosse-maquette.vercel.app/assets/partage/zinguerie-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gouttière en zinc neuve sous les tuiles">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"Artisan Sandero","legalName":"HORTICA DANY (SANDERO ARTISAN)","url":"https://artisan-sandero-brosse-maquette.vercel.app/","telephone":"+33176292634","foundingDate":"2006","address":{"@type":"PostalAddress","streetAddress":"105 rue du Maréchal Foch","postalCode":"95150","addressLocality":"Taverny","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"20:00"}],"areaServed":["Taverny","Saint-Leu-la-Forêt","Ermont","Eaubonne","Cormeilles-en-Parisis"],"vatID":"FR75492427893","description":"Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement de façades et charpente. Garantie décennale."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="48"><span data-voile-libelle>Zinguerie et charpente</span></div><div class="voile-tuiles"></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-toit" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span></div>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="128" height="64" data-ouverture-objet>
+  <p class="ouverture-nom"><span>Artisan</span> <span class="marque-b">Sandero</span></p>
+  <p class="ouverture-ligne">Couvreurs de père en fils depuis 2006</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Artisan Sandero" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="64" height="32"><span class="marque"><span>Artisan</span> <span class="marque-b">Sandero</span></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/couverture" data-libelle="Couverture">Couverture</a></li><li><a href="/facades" data-libelle="Façades et peinture">Façades et peinture</a></li><li><a href="/zinguerie" data-libelle="Zinguerie et charpente" aria-current="page">Zinguerie et charpente</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Devis gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/couverture" class="menu-lien" data-libelle="Couverture">Couverture</a></li><li style="--i:2"><a href="/facades" class="menu-lien" data-libelle="Façades et peinture">Façades et peinture</a></li><li style="--i:3"><a href="/zinguerie" class="menu-lien" data-libelle="Zinguerie et charpente" aria-current="page">Zinguerie et charpente</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33176292634">Appeler 01 76 29 26 34</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-page ouv-zinguerie fond-ardoise ecran" id="debut" data-page-ouverture>
+  <figure class="media ouv-zinguerie-media" data-grok data-prioritaire data-iris-centre style="--cadrage:62% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/zinguerie-ouverture-mobile-640.webp 640w, /assets/images/grok/zinguerie-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 62vw">
+    <img src="/assets/images/grok/zinguerie-ouverture-1280.webp" srcset="/assets/images/grok/zinguerie-ouverture-640.webp 640w, /assets/images/grok/zinguerie-ouverture-1280.webp 1280w, /assets/images/grok/zinguerie-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 62vw" alt="Gouttière en zinc neuve sous les tuiles, gouttes de pluie en perles" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="ouv-zinguerie-texte">
+    <p class="surtitre" data-anime="gsap">Zinguerie et charpente</p>
+    <h1 data-anime="gsap">Ce qui guide l&#39;eau, et ce qui porte le toit.</h1>
+    <p class="ouv-page-intro" data-anime="gsap">Gouttières, chéneaux, noues, solins et cheminées ; charpente bois renforcée, remplacée et traitée.</p>
+    <div class="ouv-actions" data-anime="gsap">
+      <a href="/contact?prestation=zinguerie#devis" class="bouton" data-libelle="Contact" data-action-principale>Demander un devis zinguerie</a>
+    </div>
+    <p class="ouv-info" data-anime="gsap" data-info-cle>Soudure à chaud ou à froid, sur mesure</p>
+    <div class="gouttiere-dessin" data-effet="goutte" aria-hidden="true">
+      <svg viewBox="0 0 600 70" preserveAspectRatio="none"><path class="gd-zinc" d="M0 18 H600 V34 Q600 58 576 58 H24 Q0 58 0 34 Z"/><path class="gd-reflet" d="M10 26 H590"/></svg>
+      <span class="gd-goutte"></span><span class="gd-goutte gd-goutte--2"></span>
+    </div>
+  </div>
+</section>
+<section class="gouttieres conteneur" id="gouttieres">
+  <div class="gouttieres-tete">
+    <p class="surtitre">Gouttières</p>
+    <h2 data-anime="lignes">Quatre matériaux, une seule règle : que l&#39;eau parte.</h2>
+    <p data-anime>Pose, remplacement et entretien de gouttières, soudées à chaud ou à froid.</p>
+  </div>
+  <div class="gouttieres-grille">
+    <ul class="materiaux" data-anime="cascade">
+      <li class="materiau" style="--m:#9aa3a8"><span class="materiau-profil" aria-hidden="true"></span><h3>Zinc</h3><p>Le classique des toits de la région, soudé sur place.</p></li><li class="materiau" style="--m:#c7cbce"><span class="materiau-profil" aria-hidden="true"></span><h3>Aluminium</h3><p>Léger, sans rouille, en grande longueur.</p></li><li class="materiau" style="--m:#e9e9e6"><span class="materiau-profil" aria-hidden="true"></span><h3>PVC</h3><p>Économique et simple à entretenir.</p></li><li class="materiau" style="--m:#7e888e"><span class="materiau-profil" aria-hidden="true"></span><h3>Acier galvanisé</h3><p>Robuste, pour les grandes longueurs exposées.</p></li>
+    </ul>
+    <figure class="media gouttieres-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/zinguerie-soudure-960.webp" srcset="/assets/images/zinguerie-soudure-480.webp 480w, /assets/images/zinguerie-soudure-640.webp 640w, /assets/images/zinguerie-soudure-960.webp 960w" sizes="(max-width: 760px) 100vw, 34vw" alt="Soudure d&#39;une gouttière en zinc au fer à souder" width="960" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="pieces fond-zinc" id="cheneaux">
+  <div class="conteneur pieces-grille">
+    <div>
+      <h2 data-anime="lignes">Chéneaux, noues, solins et rives.</h2>
+      <p data-anime>Les pièces de zinc qui font la jonction entre deux pans, contre un mur ou en bord de toit : posées ou remplacées sur mesure.</p>
+      <h3 data-anime>La cheminée, remise d&#39;aplomb.</h3>
+      <p data-anime>Dépose, reconstruction et repose de la cheminée sur le toit, puis un enduit ou une plaque de zinc pour renforcer la structure.</p>
+    </div>
+    <div class="pieces-photos" data-anime="cascade">
+      <figure class="media pieces-photo" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/zinguerie-cheneau-640.webp" srcset="/assets/images/zinguerie-cheneau-480.webp 480w, /assets/images/zinguerie-cheneau-640.webp 640w" sizes="(max-width: 760px) 50vw, 22vw" alt="Noue en zinc neuve entre deux pans de tuiles" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media pieces-photo" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/zinguerie-pliage-640.webp" srcset="/assets/images/zinguerie-pliage-480.webp 480w, /assets/images/zinguerie-pliage-640.webp 640w" sizes="(max-width: 760px) 50vw, 22vw" alt="Un zingueur plie une feuille de zinc à la plieuse" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="signes conteneur" id="signes">
+  <h2 data-anime="lignes">Quatre signes qu&#39;il faut changer la zinguerie.</h2>
+  <ul class="signes-liste" data-effet="signes" data-visuel>
+    <li class="signe" style="--i:0"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M11 21 l6 6 12-14" pathLength="1"/></svg><span>Des fuites fréquentes</span></li><li class="signe" style="--i:1"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M11 21 l6 6 12-14" pathLength="1"/></svg><span>De la rouille</span></li><li class="signe" style="--i:2"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M11 21 l6 6 12-14" pathLength="1"/></svg><span>Des déformations visibles</span></li><li class="signe" style="--i:3"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M11 21 l6 6 12-14" pathLength="1"/></svg><span>Des joints abîmés</span></li>
+  </ul>
+  <p class="signes-note" data-anime>Entre deux, nettoyez les gouttières régulièrement : débris retirés, corrosion et fissures contrôlées.</p>
+</section>
+<section class="charpente fond-ardoise" id="charpente">
+  <div class="conteneur charpente-grille">
+    <div class="charpente-texte">
+      <p class="surtitre">Charpente</p>
+      <h2 data-anime="lignes">Une charpente solide pour des décennies.</h2>
+      <p data-anime>Charpente bois traditionnelle : nous évaluons son état, la renforçons et remplaçons les pièces abîmées.</p>
+      <div class="charpente-dessin" data-effet="chevrons" aria-hidden="true">
+        <svg viewBox="0 0 530 230">
+          <path class="ch-panne" d="M10 200 H520"/><path class="ch-panne" d="M10 60 H520"/>
+          <rect class="ch-chevron" x="31" y="40" width="18" height="180" rx="2" style="--i:0"/><rect class="ch-chevron ch-abime" x="81" y="40" width="18" height="180" rx="2" style="--i:1"/><rect class="ch-chevron" x="131" y="40" width="18" height="180" rx="2" style="--i:2"/><rect class="ch-chevron" x="181" y="40" width="18" height="180" rx="2" style="--i:3"/><rect class="ch-chevron ch-abime" x="231" y="40" width="18" height="180" rx="2" style="--i:4"/><rect class="ch-chevron ch-abime" x="281" y="40" width="18" height="180" rx="2" style="--i:5"/><rect class="ch-chevron" x="331" y="40" width="18" height="180" rx="2" style="--i:6"/><rect class="ch-chevron" x="381" y="40" width="18" height="180" rx="2" style="--i:7"/><rect class="ch-chevron ch-abime" x="431" y="40" width="18" height="180" rx="2" style="--i:8"/><rect class="ch-chevron" x="481" y="40" width="18" height="180" rx="2" style="--i:9"/>
+          <path class="ch-liteau" d="M10 90 H520"/><path class="ch-liteau" d="M10 130 H520"/><path class="ch-liteau" d="M10 170 H520"/>
+        </svg>
+      </div>
+      <ul class="charpente-points" data-anime="cascade">
+        <li>Voliges, chevrons, liteaux : chaque pièce abîmée est remplacée.</li>
+        <li>Traitements préventifs et curatifs contre les insectes xylophages et la mérule, par pulvérisation et injection.</li>
+        <li>Une bonne ventilation des combles limite l&#39;humidité qui fait pourrir le bois.</li>
+      </ul>
+    </div>
+    <div class="charpente-photos">
+      <figure class="media charpente-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/charpente-chantier-960.webp" srcset="/assets/images/charpente-chantier-480.webp 480w, /assets/images/charpente-chantier-640.webp 640w, /assets/images/charpente-chantier-960.webp 960w" sizes="(max-width: 760px) 100vw, 30vw" alt="Charpente découverte pendant une réfection, un couvreur sur le faîtage" width="960" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media charpente-photo charpente-photo--decale" data-grok data-fx="parallaxe" data-fx-force="14" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/charpente-combles-960.webp" srcset="/assets/images/grok/charpente-combles-480.webp 480w, /assets/images/grok/charpente-combles-640.webp 640w, /assets/images/grok/charpente-combles-960.webp 960w" sizes="(max-width: 760px) 100vw, 24vw" alt="Charpente traditionnelle en bois dans des combles, chevrons et liteaux neufs" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="faq-page conteneur" id="questions">
+  <h2 data-anime="lignes">Questions sur la zinguerie et la charpente</h2>
+  <div class="faq-liste" data-anime="cascade">
+    <details class="faq-item"><summary>Comment entretenir ses gouttières ?</summary><p>Retirez feuilles et débris régulièrement, et faites contrôler la corrosion et les joints.</p></details><details class="faq-item"><summary>Quels signes sur une charpente ?</summary><p>Du bois qui s&#39;effrite, de la poussière de bois, des taches d&#39;humidité ou un toit qui se creuse : faites-la évaluer.</p></details><details class="faq-item"><summary>Comment protéger le bois ?</summary><p>Par des traitements insecticides et fongicides, et une ventilation suffisante des combles.</p></details>
+  </div>
+</section>
+<section class="bande-appel bande-appel--zinc fond-zinc" id="appel">
+  <div class="conteneur bande-appel-grille">
+    <h2 data-anime="lignes">Une gouttière qui déborde, une poutre qui inquiète ?</h2>
+    <p class="bande-appel-actions" data-anime><a href="/contact?prestation=zinguerie#devis" class="bouton" data-libelle="Contact">Demander un devis</a> <a class="lien-tel" href="tel:+33176292634">01 76 29 26 34</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-ardoise" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="96" height="48">
+      <p class="pied-nom"><span>Artisan</span> <span class="marque-b">Sandero</span></p>
+      <p>Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement et charpente.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Atelier</p>
+      <p>105 rue du Maréchal Foch, 95150 Taverny<br><a href="tel:+33176292634">01 76 29 26 34</a></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Du lundi au samedi, de 8 h à 20 h. Fermé le dimanche.<br><span class="statut" data-statut aria-live="polite"></span></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/couverture" data-libelle="Couverture">Couverture</a></li><li><a href="/facades" data-libelle="Façades et peinture">Façades et peinture</a></li><li><a href="/zinguerie" data-libelle="Zinguerie et charpente" aria-current="page">Zinguerie et charpente</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+    <p>© Artisan Sandero</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33176292634">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Devis gratuit</a>
+</div>
+</body>
+</html>

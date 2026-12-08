@@ -1,0 +1,16 @@
+{
+ "id": "20261208-105606-standard-partiel",
+ "date": "2026-12-08T09:56:06.762Z",
+ "date_locale": "2026-12-08T10:56:06+01:00",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers"
+ ],
+ "version": "3",
+ "echecs": 0,
+ "aRegarder": 2,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

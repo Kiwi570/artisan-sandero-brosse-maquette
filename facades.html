@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="fr" data-v="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Façades et peinture : ravalement, façades et boiseries · Artisan Sandero</title>
+<meta name="description" content="Ravalement de façades en béton, brique et pierre, peinture de façades, de boiseries et de toiture à Taverny et alentour.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://artisan-sandero-brosse-maquette.vercel.app/facades">
+<style>:root{--fond:#f5f4f0;--texte:#1b232a;--voile-fond:#1b232a;--ouverture-fond:#1b232a;--menu-fond:#1b232a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/besley-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<style>@font-face{font-family:'Besley';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Besley secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
+<meta name="theme-color" content="#f5f4f0">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Artisan Sandero">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Façades et peinture : ravalement, façades et boiseries · Artisan Sandero">
+<meta property="og:description" content="Ravalement de façades en béton, brique et pierre, peinture de façades, de boiseries et de toiture à Taverny et alentour.">
+<meta property="og:url" content="https://artisan-sandero-brosse-maquette.vercel.app/facades">
+<meta property="og:image" content="https://artisan-sandero-brosse-maquette.vercel.app/assets/partage/facades-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Façade fraîchement enduite, finition grattée">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"Artisan Sandero","legalName":"HORTICA DANY (SANDERO ARTISAN)","url":"https://artisan-sandero-brosse-maquette.vercel.app/","telephone":"+33176292634","foundingDate":"2006","address":{"@type":"PostalAddress","streetAddress":"105 rue du Maréchal Foch","postalCode":"95150","addressLocality":"Taverny","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"20:00"}],"areaServed":["Taverny","Saint-Leu-la-Forêt","Ermont","Eaubonne","Cormeilles-en-Parisis"],"vatID":"FR75492427893","description":"Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement de façades et charpente. Garantie décennale."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="48"><span data-voile-libelle>Façades et peinture</span></div><div class="voile-tuiles"></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-toit" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span></div>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="128" height="64" data-ouverture-objet>
+  <p class="ouverture-nom"><span>Artisan</span> <span class="marque-b">Sandero</span></p>
+  <p class="ouverture-ligne">Couvreurs de père en fils depuis 2006</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Artisan Sandero" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="64" height="32"><span class="marque"><span>Artisan</span> <span class="marque-b">Sandero</span></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/couverture" data-libelle="Couverture">Couverture</a></li><li><a href="/facades" data-libelle="Façades et peinture" aria-current="page">Façades et peinture</a></li><li><a href="/zinguerie" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Devis gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/couverture" class="menu-lien" data-libelle="Couverture">Couverture</a></li><li style="--i:2"><a href="/facades" class="menu-lien" data-libelle="Façades et peinture" aria-current="page">Façades et peinture</a></li><li style="--i:3"><a href="/zinguerie" class="menu-lien" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33176292634">Appeler 01 76 29 26 34</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-page ouv-facades" id="debut" data-page-ouverture>
+  <div class="conteneur ouv-facades-tete">
+    <p class="surtitre" data-anime="gsap">Façades et peinture</p>
+    <h1 data-anime="gsap">Une maison qui reprend des couleurs.</h1>
+    <div class="ouv-facades-bas" data-anime="gsap">
+      <p class="ouv-page-intro">Ravalement de façades en béton, brique et pierre ; peinture de façades, de boiseries et de toiture.</p>
+      <div class="ouv-actions">
+        <a href="/contact?prestation=ravalement#devis" class="bouton" data-libelle="Contact" data-action-principale>Demander un devis façade</a>
+        <p class="ouv-info" data-info-cle><span class="pastille-statut pastille-saison" aria-hidden="true"></span>Saisons idéales : printemps et automne</p>
+      </div>
+    </div>
+  </div>
+  <figure class="media ouv-facades-bande" data-grok data-prioritaire data-iris-centre data-fx="parallaxe" data-fx-force="10" style="--cadrage:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/facades-ouverture-mobile-640.webp 640w, /assets/images/grok/facades-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/facades-ouverture-1280.webp" srcset="/assets/images/grok/facades-ouverture-640.webp 640w, /assets/images/grok/facades-ouverture-1280.webp 1280w, /assets/images/grok/facades-ouverture-1920.webp 1920w" sizes="100vw" alt="Façade fraîchement enduite, finition grattée, encadrement de fenêtre repeint" width="1280" height="549" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="ravalement conteneur" id="ravalement">
+  <div class="ravalement-dessin" data-effet="bandes-facade" data-etape="0" aria-hidden="true">
+    <svg viewBox="0 0 400 440">
+      <defs>
+        <pattern id="rv-grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".9" fill="rgba(0,0,0,.12)"/><circle cx="4.5" cy="4" r=".7" fill="rgba(255,255,255,.35)"/></pattern>
+        <clipPath id="rv-mur"><rect x="50" y="150" width="300" height="270"/></clipPath>
+      </defs>
+      <path class="rv-toit" d="M20 152 L200 34 L380 152 Z"/>
+      <path class="rv-toit-rangs" d="M58 128 H342 M94 104 H306 M130 80 H270 M166 56 H234"/>
+      <rect class="rv-gouttiere" x="40" y="148" width="320" height="8" rx="4"/>
+      <rect class="rv-descente" x="336" y="156" width="8" height="264"/>
+      <g clip-path="url(#rv-mur)">
+        <rect class="rv-mur" x="50" y="150" width="300" height="270"/>
+        <g class="rv-sale"><ellipse cx="110" cy="400" rx="80" ry="40"/><ellipse cx="300" cy="170" rx="70" ry="26"/><ellipse cx="200" cy="300" rx="40" ry="60" opacity=".5"/><ellipse cx="330" cy="380" rx="40" ry="50"/></g>
+        <rect class="rv-enduit" x="50" y="150" width="300" height="270" fill="url(#rv-grain)"/>
+        <g class="rv-bandes"><rect x="50" y="150" width="300" height="54" fill="#efe6d6" style="--i:0"/><rect x="50" y="204" width="300" height="54" fill="#efe6d6" style="--i:1"/><rect x="50" y="258" width="300" height="54" fill="#efe6d6" style="--i:2"/><rect x="50" y="312" width="300" height="54" fill="#efe6d6" style="--i:3"/><rect x="50" y="366" width="300" height="54" fill="#efe6d6" style="--i:4"/></g>
+        <g class="rv-fissures"><path d="M110 168 l12 20 -6 14 10 22 -4 16"/><path d="M290 300 l-10 16 8 12 -12 24"/><path d="M220 350 l14 10 -4 18 8 14"/></g>
+        <g class="rv-joints"><path d="M110 168 l12 20 -6 14 10 22 -4 16"/><path d="M290 300 l-10 16 8 12 -12 24"/><path d="M220 350 l14 10 -4 18 8 14"/></g>
+      </g>
+      <g class="rv-ouvrants"><rect class="rv-volet" x="74" y="196" width="16" height="94"/><rect class="rv-volet" x="156" y="196" width="16" height="94"/><rect class="rv-fenetre" x="90" y="196" width="66" height="94" rx="2"/><rect class="rv-volet" x="228" y="196" width="16" height="94"/><rect class="rv-volet" x="310" y="196" width="16" height="94"/><rect class="rv-fenetre" x="244" y="196" width="66" height="94" rx="2"/><rect class="rv-porte" x="170" y="320" width="60" height="100" rx="3"/></g>
+      <g class="rv-loupe"><circle cx="122" cy="196" r="34"/><path d="M146 220 l30 30"/></g>
+      <line class="rv-sol" x1="10" y1="420" x2="390" y2="420"/>
+    </svg>
+    <p class="rv-legende" aria-hidden="true"><span data-rv-legende data-avant="Avant les travaux">Avant les travaux</span></p>
+  </div>
+  <div class="ravalement-texte">
+    <p class="surtitre">Ravalement de façade</p>
+    <h2 data-anime="lignes">Cinq étapes, une façade neuve.</h2>
+    <ol class="rv-etapes">
+      <li class="rv-etape" data-rv="1"><span class="etape-num">1</span><div><h3>Diagnostic</h3><p>Nous repérons les fissures, les zones abîmées et la nature du support.</p></div></li><li class="rv-etape" data-rv="2"><span class="etape-num">2</span><div><h3>Nettoyage</h3><p>Saletés, mousses et impuretés sont retirées avant tout enduit.</p></div></li><li class="rv-etape" data-rv="3"><span class="etape-num">3</span><div><h3>Rebouchage</h3><p>Les fissures sont reprises avec des enduits grattés puis projetés.</p></div></li><li class="rv-etape" data-rv="4"><span class="etape-num">4</span><div><h3>Enduit protecteur</h3><p>Un enduit adapté au support, minéral, organique ou à la chaux.</p></div></li><li class="rv-etape" data-rv="5"><span class="etape-num">5</span><div><h3>Peinture</h3><p>Une peinture de façade adaptée : acrylique, siloxane ou pliolite.</p></div></li>
+    </ol>
+    <figure class="media rv-photo" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/facades-echafaudage-960.webp" srcset="/assets/images/facades-echafaudage-480.webp 480w, /assets/images/facades-echafaudage-640.webp 640w, /assets/images/facades-echafaudage-960.webp 960w" sizes="(max-width: 760px) 100vw, 40vw" alt="Échafaudage avec garde-corps monté contre une façade pendant un ravalement" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="finitions fond-zinc" id="finitions">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Quatre finitions au choix.</h2>
+    <p data-anime>Sur béton, brique ou pierre, l&#39;enduit se termine comme vous le voulez.</p>
+    <ul class="finitions-liste" data-effet="rouleau" data-visuel>
+      <li class="finition" style="--i:0"><span class="finition-texture finition-1" aria-hidden="true"><svg viewBox="0 0 200 200" preserveAspectRatio="none"><filter id="fin-1" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .012" numOctaves="2" seed="3" result="b"/><feDiffuseLighting in="b" surfaceScale="1.4" lighting-color="#f6f1e8"><feDistantLight azimuth="225" elevation="62"/></feDiffuseLighting></filter><rect width="200" height="200" fill="#ece6da"/><rect width="200" height="200" filter="url(#fin-1)"/></svg><span class="finition-rouleau"></span></span><strong>Lisse</strong></li><li class="finition" style="--i:1"><span class="finition-texture finition-2" aria-hidden="true"><svg viewBox="0 0 200 200" preserveAspectRatio="none"><filter id="fin-2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="b"/><feDiffuseLighting in="b" surfaceScale="2.2" lighting-color="#f4efe6"><feDistantLight azimuth="225" elevation="48"/></feDiffuseLighting></filter><rect width="200" height="200" fill="#ece6da"/><rect width="200" height="200" filter="url(#fin-2)"/></svg><span class="finition-rouleau"></span></span><strong>Grattée</strong></li><li class="finition" style="--i:2"><span class="finition-texture finition-3" aria-hidden="true"><svg viewBox="0 0 200 200" preserveAspectRatio="none"><filter id="fin-3" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".022 .06" numOctaves="3" seed="11" result="b"/><feDiffuseLighting in="b" surfaceScale="3.2" lighting-color="#f4efe6"><feDistantLight azimuth="210" elevation="52"/></feDiffuseLighting></filter><rect width="200" height="200" fill="#ece6da"/><rect width="200" height="200" filter="url(#fin-3)"/></svg><span class="finition-rouleau"></span></span><strong>Talochée</strong></li><li class="finition" style="--i:3"><span class="finition-texture finition-4" aria-hidden="true"><svg viewBox="0 0 200 200" preserveAspectRatio="none"><filter id="fin-4" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".16" numOctaves="2" seed="5" result="b"/><feDiffuseLighting in="b" surfaceScale="5" lighting-color="#f4efe6"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting></filter><rect width="200" height="200" fill="#ece6da"/><rect width="200" height="200" filter="url(#fin-4)"/></svg><span class="finition-rouleau"></span></span><strong>Projetée</strong></li>
+    </ul>
+  </div>
+</section>
+<section class="peinture conteneur" id="peinture">
+  <h2 data-anime="lignes">La peinture, du sol au toit.</h2>
+  <div class="peinture-grille">
+    <figure class="media peinture-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/facades-rouleau-960.webp" srcset="/assets/images/grok/facades-rouleau-480.webp 480w, /assets/images/grok/facades-rouleau-640.webp 640w, /assets/images/grok/facades-rouleau-960.webp 960w" sizes="(max-width: 760px) 100vw, 30vw" alt="Rouleau qui pose une couche de peinture de façade sur un enduit lisse" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <ul class="peinture-liste" data-anime="cascade">
+      <li><h3>Façades</h3><p>Peintures acryliques ou siloxanes : aspect neuf, protection contre l&#39;humidité, meilleure isolation thermique.</p></li>
+      <li><h3>Boiseries</h3><p>Peintures microporeuses pour volets, portes et avant-toits : contre les intempéries, l&#39;humidité, les UV et les nuisibles.</p></li>
+      <li><h3>Toiture</h3><p>Une couche d&#39;accrochage primaire, puis la peinture : elle protège les tuiles des intempéries, des UV et de la corrosion.</p></li>
+    </ul>
+    <figure class="media peinture-media peinture-media--decale" data-grok data-fx="parallaxe" data-fx-force="14" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/facades-boiseries-960.webp" srcset="/assets/images/grok/facades-boiseries-480.webp 480w, /assets/images/grok/facades-boiseries-640.webp 640w, /assets/images/grok/facades-boiseries-960.webp 960w" sizes="(max-width: 760px) 100vw, 26vw" alt="Volets en bois fraîchement repeints, pinceau posé sur le pot" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="marques conteneur" id="marques">
+  <div>
+    <h2 data-anime="lignes">Des peintures de marques reconnues.</h2>
+    <p data-anime>Maestria, Tollens, Dulux Valentine et Sikkens : un résultat qui dure.</p>
+  </div>
+  <ul class="marques-liste" data-anime="cascade">
+    <li><img src="/assets/images/marque-maestria-320.webp" alt="Maestria" width="180" height="116" loading="lazy"></li><li><img src="/assets/images/marque-tollens-320.webp" alt="Tollens" width="180" height="116" loading="lazy"></li><li><img src="/assets/images/marque-sikkens-320.webp" alt="Sikkens" width="180" height="116" loading="lazy"></li>
+    <li class="marques-texte">Dulux Valentine</li>
+  </ul>
+</section>
+<section class="faq-page conteneur" id="questions">
+  <h2 data-anime="lignes">Questions sur votre façade</h2>
+  <div class="faq-liste" data-anime="cascade">
+    <details class="faq-item"><summary>Le ravalement est-il obligatoire ?</summary><p>Il l&#39;est dans les communes qui l&#39;imposent par arrêté, en général tous les dix ans. Renseignez-vous auprès de votre mairie : nous vous aidons à préparer le dossier.</p></details><details class="faq-item"><summary>Quelle saison choisir ?</summary><p>Le printemps ou l&#39;automne : ni gel ni forte chaleur, l&#39;enduit et la peinture sèchent bien.</p></details><details class="faq-item"><summary>Comment se prépare une peinture ?</summary><p>En trois temps : nettoyage, réparation des fissures et des trous, puis une sous-couche adaptée au support.</p></details>
+  </div>
+</section>
+<section class="carte-appel conteneur" id="appel">
+  <div class="carte-appel-boite" data-anime>
+    <svg class="carte-appel-saisons" viewBox="0 0 120 120" aria-hidden="true" data-effet="saisons"><circle cx="60" cy="60" r="50"/><path class="saison-on" pathLength="1" d="M60 10 A50 50 0 0 1 110 60"/><path class="saison-on" pathLength="1" d="M60 110 A50 50 0 0 1 10 60"/><text x="60" y="56">printemps</text><text x="60" y="74">automne</text></svg>
+    <div>
+      <h2>Le printemps est la bonne saison pour une façade.</h2>
+      <p>Prenez date dès maintenant : le diagnostic et le devis sont gratuits.</p>
+      <p><a href="/contact?prestation=ravalement#devis" class="bouton" data-libelle="Contact">Demander un devis façade</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied fond-ardoise" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="96" height="48">
+      <p class="pied-nom"><span>Artisan</span> <span class="marque-b">Sandero</span></p>
+      <p>Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement et charpente.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Atelier</p>
+      <p>105 rue du Maréchal Foch, 95150 Taverny<br><a href="tel:+33176292634">01 76 29 26 34</a></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Du lundi au samedi, de 8 h à 20 h. Fermé le dimanche.<br><span class="statut" data-statut aria-live="polite"></span></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/couverture" data-libelle="Couverture">Couverture</a></li><li><a href="/facades" data-libelle="Façades et peinture" aria-current="page">Façades et peinture</a></li><li><a href="/zinguerie" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+    <p>© Artisan Sandero</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33176292634">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Devis gratuit</a>
+</div>
+</body>
+</html>

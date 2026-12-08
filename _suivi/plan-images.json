@@ -1,0 +1,403 @@
+[
+ {
+  "nom": "logo",
+  "source": "recu/logo-logotype-2024-1920w.webp",
+  "role": "logo",
+  "page": "Toutes",
+  "emplacement": "logo",
+  "alt": "Artisan Sandero"
+ },
+ {
+  "nom": "accueil-drone",
+  "source": "recu/prise-vue-drone-refection.webp",
+  "role": "ouverture",
+  "page": "Accueil",
+  "emplacement": "ouverture",
+  "ratio": "4:3",
+  "mobile": true,
+  "beaute": 4,
+  "alt": "Vue de drone d'une réfection de toiture : la couverture déposée jusqu'aux liteaux, les tuiles neuves prêtes",
+  "priorite": "Indispensable"
+ },
+ {
+  "nom": "accueil-brosse",
+  "source": "recu/utilisation-brosse-metallique-nettoyer.webp",
+  "role": "vignette",
+  "page": "Accueil",
+  "emplacement": "moment, preuve",
+  "ratio": "1:1",
+  "beaute": 3,
+  "alt": "Brosse de couvreur sur des tuiles couvertes de mousse, pendant un démoussage"
+ },
+ {
+  "nom": "accueil-charpente",
+  "source": "recu/professionnel-batisse.webp",
+  "role": "portrait",
+  "page": "Accueil",
+  "emplacement": "preuves",
+  "ratio": "3:4",
+  "beaute": 4,
+  "alt": "Un couvreur sur le faîtage d'une charpente ouverte, sous un ciel bleu"
+ },
+ {
+  "nom": "accueil-equipe",
+  "source": "recu/profesionnel-entreprise-pointant-doigt.webp",
+  "role": "vignette",
+  "page": "Accueil",
+  "emplacement": "preuves, l'équipe",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Un couvreur d'Artisan Sandero, veste au logo, montre la toiture d'une maison"
+ },
+ {
+  "nom": "accueil-appel",
+  "source": "recu/travaux-couverture-realises-entreprise.webp",
+  "role": "section-fond",
+  "page": "Accueil",
+  "emplacement": "appel final",
+  "ratio": "16:9",
+  "mobile": true,
+  "beaute": 4,
+  "alt": "Toiture en tuiles terre cuite refaite, rive en zinc neuve"
+ },
+ {
+  "nom": "metier-couverture",
+  "source": "recu/pose-tuiles-orange.webp",
+  "role": "carte-service",
+  "page": "Accueil",
+  "emplacement": "index des métiers : couverture",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Couverture en cours : liteaux posés, tuiles orange prêtes"
+ },
+ {
+  "nom": "metier-zinguerie",
+  "source": "recu/artisan-sandero-couvreurs-40-2.webp",
+  "role": "carte-service",
+  "page": "Accueil",
+  "emplacement": "index des métiers : zinguerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Soudure d'une gouttière en zinc au fer à souder"
+ },
+ {
+  "nom": "grok/metier-peinture",
+  "source": "grok/peinture-boiseries.png",
+  "role": "carte-service",
+  "page": "Accueil",
+  "emplacement": "index des métiers : peinture",
+  "ratio": "4:5",
+  "beaute": 4,
+  "gabarit": "scene-metier",
+  "scene": "freshly painted wooden window shutters in soft grey-green, a wide brush resting on the edge of a paint pot on the sill",
+  "alt": "Volets en bois fraîchement repeints, pinceau posé sur le pot",
+  "priorite": "Conseillée"
+ },
+ {
+  "nom": "metier-ravalement",
+  "source": "recu/travaux-cours-chez-particulier.webp",
+  "role": "carte-service",
+  "page": "Accueil",
+  "emplacement": "index des métiers : ravalement",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Échafaudage avec garde-corps monté contre une façade pendant un ravalement"
+ },
+ {
+  "nom": "grok/metier-charpente",
+  "source": "grok/charpente-bois.png",
+  "role": "carte-service",
+  "page": "Accueil",
+  "emplacement": "index des métiers : charpente",
+  "ratio": "4:5",
+  "beaute": 4,
+  "gabarit": "lieu",
+  "scene": "an attic with a traditional light-oak roof frame, rafters, purlins and new battens, clean swept floor",
+  "alt": "Charpente traditionnelle en bois dans des combles, chevrons et liteaux neufs",
+  "priorite": "Indispensable"
+ },
+ {
+  "nom": "couverture-pose",
+  "source": "recu/pose-tuiles-orange.webp",
+  "role": "ouverture",
+  "page": "Couverture",
+  "emplacement": "ouverture",
+  "ratio": "3:4",
+  "beaute": 4,
+  "alt": "Un couvreur sur les liteaux, les tuiles orange en piles, avant la pose"
+ },
+ {
+  "nom": "couverture-fenetre",
+  "source": "recu/fenetre-toit-nouvellement-posee.webp",
+  "role": "galerie",
+  "page": "Couverture",
+  "emplacement": "fenêtres de toit",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Fenêtre de toit neuve posée entre les liteaux, avant la couverture"
+ },
+ {
+  "nom": "couverture-renovation",
+  "source": "recu/renovation-toiture-professionnel.webp",
+  "role": "galerie",
+  "page": "Couverture",
+  "emplacement": "rénovation",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Rénovation de toiture : écran sous toiture et liteaux neufs autour d'une fenêtre de toit"
+ },
+ {
+  "nom": "couverture-faitage",
+  "source": "recu/pose-faitage-professionnel-entreprise-2.webp",
+  "role": "vignette",
+  "page": "Couverture",
+  "emplacement": "rénovation, faîtage",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Un couvreur scelle les faîtières au sommet d'une toiture"
+ },
+ {
+  "nom": "couverture-chantier",
+  "source": "recu/unnamed-640w.webp",
+  "role": "vignette",
+  "page": "Couverture",
+  "emplacement": "pose",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Couverture en cours, liteaux et tuiles terre cuite"
+ },
+ {
+  "nom": "grok/couverture-isolation",
+  "source": "grok/isolation-combles.png",
+  "role": "galerie",
+  "page": "Couverture",
+  "emplacement": "isolation",
+  "ratio": "4:5",
+  "beaute": 4,
+  "gabarit": "lieu",
+  "scene": "an attic under a pitched roof with thick rock wool insulation fitted neatly between wooden rafters, a roof window letting in daylight",
+  "alt": "Combles isolés en laine minérale entre les chevrons, sous une fenêtre de toit",
+  "priorite": "Conseillée"
+ },
+ {
+  "nom": "grok/facades-ouverture",
+  "source": "grok/facades-ouverture.png",
+  "source_mobile": "grok/facades-ouverture-portrait.png",
+  "role": "ouverture",
+  "page": "Façades et peinture",
+  "emplacement": "ouverture",
+  "ratio": "21:9",
+  "mobile": true,
+  "beaute": 4,
+  "zone_texte": "haut",
+  "gabarit": "texture",
+  "scene": "freshly rendered warm off-white facade of a detached house, fine scraped mineral render, the edge of a painted wooden window frame and a zinc downpipe on one side",
+  "alt": "Façade fraîchement enduite, finition grattée, encadrement de fenêtre repeint",
+  "priorite": "Indispensable"
+ },
+ {
+  "nom": "facades-echafaudage",
+  "source": "recu/travaux-cours-chez-particulier.webp",
+  "role": "galerie",
+  "page": "Façades et peinture",
+  "emplacement": "ravalement",
+  "ratio": "3:2",
+  "beaute": 3,
+  "alt": "Échafaudage avec garde-corps monté contre une façade pendant un ravalement"
+ },
+ {
+  "nom": "grok/facades-boiseries",
+  "source": "grok/peinture-boiseries.png",
+  "role": "galerie",
+  "page": "Façades et peinture",
+  "emplacement": "boiseries",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Volets en bois fraîchement repeints, pinceau posé sur le pot"
+ },
+ {
+  "nom": "grok/facades-rouleau",
+  "source": "grok/facade-rouleau.png",
+  "role": "galerie",
+  "page": "Façades et peinture",
+  "emplacement": "peinture de façade",
+  "ratio": "4:5",
+  "beaute": 4,
+  "gabarit": "scene-metier",
+  "scene": "a paint roller laying a fresh coat of light warm-grey masonry paint on a smooth rendered wall, the wet and dry parts clearly visible",
+  "alt": "Rouleau qui pose une couche de peinture de façade sur un enduit lisse",
+  "priorite": "Conseillée"
+ },
+ {
+  "nom": "grok/zinguerie-ouverture",
+  "source": "grok/gouttiere-zinc.png",
+  "source_mobile": "grok/gouttiere-zinc-portrait.png",
+  "role": "ouverture",
+  "page": "Zinguerie et charpente",
+  "emplacement": "ouverture",
+  "ratio": "16:9",
+  "mobile": true,
+  "beaute": 4,
+  "zone_texte": "gauche",
+  "gabarit": "section-fond",
+  "scene": "macro view of a new natural zinc half-round gutter running under the lower edge of terracotta roof tiles, rain droplets pearling into round beads on the zinc, low grazing light, shallow depth of field",
+  "alt": "Gouttière en zinc neuve sous les tuiles, gouttes de pluie en perles",
+  "priorite": "Indispensable"
+ },
+ {
+  "nom": "zinguerie-soudure",
+  "source": "recu/artisan-sandero-couvreurs-40-2.webp",
+  "role": "galerie",
+  "page": "Zinguerie et charpente",
+  "emplacement": "gouttières",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Soudure d'une gouttière en zinc au fer à souder"
+ },
+ {
+  "nom": "zinguerie-cheneau",
+  "source": "recu/changement-cheneaux-chez-particulier.webp",
+  "role": "vignette",
+  "page": "Zinguerie et charpente",
+  "emplacement": "chéneaux et noues",
+  "ratio": "1:1",
+  "beaute": 3,
+  "alt": "Noue en zinc neuve entre deux pans de tuiles"
+ },
+ {
+  "nom": "zinguerie-pliage",
+  "source": "recu/creation-cheneaux-entreprise.webp",
+  "role": "vignette",
+  "page": "Zinguerie et charpente",
+  "emplacement": "chéneaux, pliage",
+  "ratio": "1:1",
+  "beaute": 3,
+  "alt": "Un zingueur plie une feuille de zinc à la plieuse"
+ },
+ {
+  "nom": "charpente-chantier",
+  "source": "recu/professionnel-batisse.webp",
+  "role": "galerie",
+  "page": "Zinguerie et charpente",
+  "emplacement": "charpente",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Charpente découverte pendant une réfection, un couvreur sur le faîtage"
+ },
+ {
+  "nom": "grok/charpente-combles",
+  "source": "grok/charpente-bois.png",
+  "role": "galerie",
+  "page": "Zinguerie et charpente",
+  "emplacement": "remplacement des pièces",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Charpente traditionnelle en bois dans des combles, chevrons et liteaux neufs"
+ },
+ {
+  "nom": "contact-equipe",
+  "source": "recu/profesionnel-entreprise-pointant-doigt.webp",
+  "role": "portrait",
+  "page": "Contact",
+  "emplacement": "ouverture",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Un couvreur d'Artisan Sandero montre la toiture d'une maison avant le devis"
+ },
+ {
+  "nom": "grok/introuvable",
+  "source": "grok/tuile-introuvable.png",
+  "role": "404",
+  "page": "404",
+  "emplacement": "page introuvable",
+  "ratio": "16:9",
+  "mobile": true,
+  "beaute": 4,
+  "zone_texte": "gauche",
+  "consigne_scene": "A single terracotta roof tile lying alone on a freshly mown lawn, seen from slightly above, soft morning light, a long shadow, playful and calm, nobody, no house in view.",
+  "alt": "Une tuile seule posée dans l'herbe",
+  "priorite": "Conseillée"
+ },
+ {
+  "nom": "label-qualibat",
+  "source": "recu/qualibat-68e578df-640w.webp",
+  "role": "logo-client",
+  "page": "Accueil",
+  "emplacement": "preuves, labels",
+  "alt": "Qualibat"
+ },
+ {
+  "nom": "label-decennale",
+  "source": "recu/garantie-decennale-640w.webp",
+  "role": "logo-client",
+  "page": "Accueil",
+  "emplacement": "preuves, labels",
+  "alt": "Garantie décennale"
+ },
+ {
+  "nom": "label-hauteurs",
+  "source": "recu/toutes-hauteurs-640w.webp",
+  "role": "logo-client",
+  "page": "Accueil",
+  "emplacement": "preuves, labels",
+  "alt": "Toutes hauteurs"
+ },
+ {
+  "nom": "label-artisan",
+  "source": "recu/logotype-label-artisan.webp",
+  "role": "logo-client",
+  "page": "Accueil",
+  "emplacement": "preuves, labels",
+  "alt": "Label Artisan"
+ },
+ {
+  "nom": "marque-maestria",
+  "source": "recu/maestria-640w.webp",
+  "role": "logo-client",
+  "page": "Façades et peinture",
+  "emplacement": "marques",
+  "alt": "Maestria"
+ },
+ {
+  "nom": "marque-tollens",
+  "source": "recu/tollens-640w.webp",
+  "role": "logo-client",
+  "page": "Façades et peinture",
+  "emplacement": "marques",
+  "alt": "Tollens"
+ },
+ {
+  "nom": "marque-sikkens",
+  "source": "recu/sikkens-640w.webp",
+  "role": "logo-client",
+  "page": "Façades et peinture",
+  "emplacement": "marques",
+  "alt": "Sikkens"
+ },
+ {
+  "nom": "marque-velux",
+  "source": "recu/velux-640w.webp",
+  "role": "logo-client",
+  "page": "Façades et peinture",
+  "emplacement": "marques",
+  "alt": "Velux"
+ },
+ {
+  "nom": "marque-dalep",
+  "source": "recu/dalep-640w.webp",
+  "role": "logo-client",
+  "page": "Façades et peinture",
+  "emplacement": "marques",
+  "alt": "Dalep"
+ },
+ {
+  "nom": "couverture-realisee",
+  "source": "recu/travaux-couverture-realises-entreprise.webp",
+  "role": "galerie",
+  "page": "Couverture",
+  "emplacement": "pose",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Toiture en tuiles terre cuite refaite, rive en zinc neuve"
+ }
+]

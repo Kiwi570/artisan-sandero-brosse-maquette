@@ -1,0 +1,17 @@
+{
+ "id": "20261207-214712-complet-cible-partiel",
+ "date": "2026-12-07T20:52:31.541Z",
+ "date_locale": "2026-12-07T21:52:31+01:00",
+ "niveau": "complet",
+ "pages": "/,/404,/contact,/couverture,/facades,/zinguerie",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 11,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

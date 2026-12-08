@@ -1,0 +1,2476 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-logotype-2024-1920w.webp",
+    "role": "logo",
+    "alt": "Artisan Sandero",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "11dbfe30fc4b171d",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 4724,
+      "logo-480.webp": 10816
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Artisan Sandero\", sizes: '240px' })"
+  },
+  "accueil-drone": {
+    "nom": "accueil-drone",
+    "source": "recu/prise-vue-drone-refection.webp",
+    "role": "ouverture",
+    "alt": "Vue de drone d'une réfection de toiture : la couverture déposée jusqu'aux liteaux, les tuiles neuves prêtes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "668eb109eea18ebb",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 53%"
+    },
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1440,
+      "source": [
+        1920,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-drone-640.webp",
+      "accueil-drone-1280.webp",
+      "accueil-drone-1920.webp",
+      "accueil-drone-mobile-640.webp",
+      "accueil-drone-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-drone-640.webp": 103552,
+      "accueil-drone-1280.webp": 288086,
+      "accueil-drone-1920.webp": 457368,
+      "accueil-drone-mobile-640.webp": 187464,
+      "accueil-drone-mobile-1080.webp": 297532
+    },
+    "media": "c.media({ nom: 'accueil-drone', alt: \"Vue de drone d'une réfection de toiture : la couverture déposée jusqu'aux liteaux, les tuiles neuves prêtes\", cadrage: '50% 53%', cadrageMobile: '50% 53%', sizes: '100vw', priorite: true })"
+  },
+  "accueil-brosse": {
+    "nom": "accueil-brosse",
+    "source": "recu/utilisation-brosse-metallique-nettoyer.webp",
+    "role": "vignette",
+    "alt": "Brosse de couvreur sur des tuiles couvertes de mousse, pendant un démoussage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "de554707167f248a",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 471,
+      "height": 471,
+      "source": [
+        472,
+        471
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "472 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,36 fois (source de 471 px après recadrage)"
+    ],
+    "fichiers": [
+      "accueil-brosse-480.webp",
+      "accueil-brosse-640.webp"
+    ],
+    "poids": {
+      "accueil-brosse-480.webp": 60228,
+      "accueil-brosse-640.webp": 85300
+    },
+    "media": "c.media({ nom: 'accueil-brosse', alt: \"Brosse de couvreur sur des tuiles couvertes de mousse, pendant un démoussage\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "accueil-charpente": {
+    "nom": "accueil-charpente",
+    "source": "recu/professionnel-batisse.webp",
+    "role": "portrait",
+    "alt": "Un couvreur sur le faîtage d'une charpente ouverte, sous un ciel bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "97c8ad612c6453aa",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "55% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-charpente-480.webp",
+      "accueil-charpente-640.webp",
+      "accueil-charpente-784.webp"
+    ],
+    "poids": {
+      "accueil-charpente-480.webp": 61944,
+      "accueil-charpente-640.webp": 102210,
+      "accueil-charpente-784.webp": 141650
+    },
+    "media": "c.media({ nom: 'accueil-charpente', alt: \"Un couvreur sur le faîtage d'une charpente ouverte, sous un ciel bleu\", cadrage: '55% 46%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "accueil-equipe": {
+    "nom": "accueil-equipe",
+    "source": "recu/profesionnel-entreprise-pointant-doigt.webp",
+    "role": "vignette",
+    "alt": "Un couvreur d'Artisan Sandero, veste au logo, montre la toiture d'une maison",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "daea8971422ecede",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "54% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1440,
+      "source": [
+        1920,
+        1454
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-equipe-480.webp",
+      "accueil-equipe-640.webp",
+      "accueil-equipe-1280.webp"
+    ],
+    "poids": {
+      "accueil-equipe-480.webp": 37218,
+      "accueil-equipe-640.webp": 67298,
+      "accueil-equipe-1280.webp": 254814
+    },
+    "media": "c.media({ nom: 'accueil-equipe', alt: \"Un couvreur d'Artisan Sandero, veste au logo, montre la toiture d'une maison\", cadrage: '54% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "accueil-appel": {
+    "nom": "accueil-appel",
+    "source": "recu/travaux-couverture-realises-entreprise.webp",
+    "role": "section-fond",
+    "alt": "Toiture en tuiles terre cuite refaite, rive en zinc neuve",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f8f9faaea55fdcfa",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "62% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 71,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1358
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-appel-640.webp",
+      "accueil-appel-1280.webp",
+      "accueil-appel-1920.webp",
+      "accueil-appel-mobile-640.webp",
+      "accueil-appel-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-appel-640.webp": 45514,
+      "accueil-appel-1280.webp": 159560,
+      "accueil-appel-1920.webp": 278364,
+      "accueil-appel-mobile-640.webp": 101486,
+      "accueil-appel-mobile-1080.webp": 202310
+    },
+    "media": "c.media({ nom: 'accueil-appel', alt: \"Toiture en tuiles terre cuite refaite, rive en zinc neuve\", cadrage: '62% 50%', cadrageMobile: '50% 45%', sizes: '100vw' })"
+  },
+  "metier-couverture": {
+    "nom": "metier-couverture",
+    "source": "recu/pose-tuiles-orange.webp",
+    "role": "carte-service",
+    "alt": "Couverture en cours : liteaux posés, tuiles orange prêtes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "129d3d4f6a3ffcc3",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "45% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 93.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "metier-couverture-480.webp",
+      "metier-couverture-640.webp",
+      "metier-couverture-1168.webp"
+    ],
+    "poids": {
+      "metier-couverture-480.webp": 64698,
+      "metier-couverture-640.webp": 100592,
+      "metier-couverture-1168.webp": 233020
+    },
+    "media": "c.media({ nom: 'metier-couverture', alt: \"Couverture en cours : liteaux posés, tuiles orange prêtes\", cadrage: '45% 42%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "metier-zinguerie": {
+    "nom": "metier-zinguerie",
+    "source": "recu/artisan-sandero-couvreurs-40-2.webp",
+    "role": "carte-service",
+    "alt": "Soudure d'une gouttière en zinc au fer à souder",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3b598da3034c08aa",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "36% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 6,
+      "width": 955,
+      "height": 1194,
+      "source": [
+        955,
+        1200
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,22 fois (source de 955 px après recadrage)"
+    ],
+    "fichiers": [
+      "metier-zinguerie-480.webp",
+      "metier-zinguerie-640.webp",
+      "metier-zinguerie-1168.webp"
+    ],
+    "poids": {
+      "metier-zinguerie-480.webp": 24314,
+      "metier-zinguerie-640.webp": 34284,
+      "metier-zinguerie-1168.webp": 70116
+    },
+    "media": "c.media({ nom: 'metier-zinguerie', alt: \"Soudure d'une gouttière en zinc au fer à souder\", cadrage: '36% 53%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/metier-peinture": {
+    "nom": "grok/metier-peinture",
+    "source": "grok/peinture-boiseries.png",
+    "role": "carte-service",
+    "alt": "Volets en bois fraîchement repeints, pinceau posé sur le pot",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e7b77471d7c1287a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 75,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metier-peinture-480.webp",
+      "grok/metier-peinture-640.webp",
+      "grok/metier-peinture-1168.webp"
+    ],
+    "poids": {
+      "grok/metier-peinture-480.webp": 23678,
+      "grok/metier-peinture-640.webp": 38914,
+      "grok/metier-peinture-1168.webp": 95516
+    },
+    "media": "c.media({ nom: 'grok/metier-peinture', alt: \"Volets en bois fraîchement repeints, pinceau posé sur le pot\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "metier-ravalement": {
+    "nom": "metier-ravalement",
+    "source": "recu/travaux-cours-chez-particulier.webp",
+    "role": "carte-service",
+    "alt": "Échafaudage avec garde-corps monté contre une façade pendant un ravalement",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "aabfd4739fcb0878",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 143,
+      "top": 0,
+      "width": 534,
+      "height": 667,
+      "source": [
+        1000,
+        667
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168",
+      "1000 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 534 px après recadrage)"
+    ],
+    "fichiers": [
+      "metier-ravalement-480.webp",
+      "metier-ravalement-640.webp"
+    ],
+    "poids": {
+      "metier-ravalement-480.webp": 52792,
+      "metier-ravalement-640.webp": 74306
+    },
+    "media": "c.media({ nom: 'metier-ravalement', alt: \"Échafaudage avec garde-corps monté contre une façade pendant un ravalement\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/metier-charpente": {
+    "nom": "grok/metier-charpente",
+    "source": "grok/charpente-bois.png",
+    "role": "carte-service",
+    "alt": "Charpente traditionnelle en bois dans des combles, chevrons et liteaux neufs",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "3606c9d54d37d725",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 8.5,
+      "l": 95.5,
+      "h": 91.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 40,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metier-charpente-480.webp",
+      "grok/metier-charpente-640.webp",
+      "grok/metier-charpente-1168.webp"
+    ],
+    "poids": {
+      "grok/metier-charpente-480.webp": 24754,
+      "grok/metier-charpente-640.webp": 37038,
+      "grok/metier-charpente-1168.webp": 83582
+    },
+    "media": "c.media({ nom: 'grok/metier-charpente', alt: \"Charpente traditionnelle en bois dans des combles, chevrons et liteaux neufs\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "couverture-pose": {
+    "nom": "couverture-pose",
+    "source": "recu/pose-tuiles-orange.webp",
+    "role": "ouverture",
+    "alt": "Un couvreur sur les liteaux, les tuiles orange en piles, avant la pose",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1edf4bcedc90a79a",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 39%"
+    },
+    "cadrage": "45% 39%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "couverture-pose-640.webp",
+      "couverture-pose-1280.webp",
+      "couverture-pose-1920.webp",
+      "couverture-pose-mobile-640.webp",
+      "couverture-pose-mobile-1080.webp"
+    ],
+    "poids": {
+      "couverture-pose-640.webp": 105174,
+      "couverture-pose-1280.webp": 271894,
+      "couverture-pose-1920.webp": 291690,
+      "couverture-pose-mobile-640.webp": 122396,
+      "couverture-pose-mobile-1080.webp": 235294
+    },
+    "media": "c.media({ nom: 'couverture-pose', alt: \"Un couvreur sur les liteaux, les tuiles orange en piles, avant la pose\", cadrage: '45% 39%', cadrageMobile: '50% 39%', sizes: '100vw', priorite: true })"
+  },
+  "couverture-fenetre": {
+    "nom": "couverture-fenetre",
+    "source": "recu/fenetre-toit-nouvellement-posee.webp",
+    "role": "galerie",
+    "alt": "Fenêtre de toit neuve posée entre les liteaux, avant la couverture",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c6284222380e60bd",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "53% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "couverture-fenetre-480.webp",
+      "couverture-fenetre-640.webp",
+      "couverture-fenetre-960.webp"
+    ],
+    "poids": {
+      "couverture-fenetre-480.webp": 68944,
+      "couverture-fenetre-640.webp": 105142,
+      "couverture-fenetre-960.webp": 183806
+    },
+    "media": "c.media({ nom: 'couverture-fenetre', alt: \"Fenêtre de toit neuve posée entre les liteaux, avant la couverture\", cadrage: '53% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "couverture-renovation": {
+    "nom": "couverture-renovation",
+    "source": "recu/renovation-toiture-professionnel.webp",
+    "role": "galerie",
+    "alt": "Rénovation de toiture : écran sous toiture et liteaux neufs autour d'une fenêtre de toit",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7f3a6f10aa0fd72b",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 63,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "couverture-renovation-480.webp",
+      "couverture-renovation-640.webp",
+      "couverture-renovation-960.webp"
+    ],
+    "poids": {
+      "couverture-renovation-480.webp": 65886,
+      "couverture-renovation-640.webp": 103226,
+      "couverture-renovation-960.webp": 187410
+    },
+    "media": "c.media({ nom: 'couverture-renovation', alt: \"Rénovation de toiture : écran sous toiture et liteaux neufs autour d'une fenêtre de toit\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "couverture-faitage": {
+    "nom": "couverture-faitage",
+    "source": "recu/pose-faitage-professionnel-entreprise-2.webp",
+    "role": "vignette",
+    "alt": "Un couvreur scelle les faîtières au sommet d'une toiture",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d3a85f92389017a5",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "53% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 4.2,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 680,
+      "height": 510,
+      "source": [
+        680,
+        510
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "680 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "couverture-faitage-480.webp",
+      "couverture-faitage-640.webp"
+    ],
+    "poids": {
+      "couverture-faitage-480.webp": 18628,
+      "couverture-faitage-640.webp": 29204
+    },
+    "media": "c.media({ nom: 'couverture-faitage', alt: \"Un couvreur scelle les faîtières au sommet d'une toiture\", cadrage: '53% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "couverture-chantier": {
+    "nom": "couverture-chantier",
+    "source": "recu/unnamed-640w.webp",
+    "role": "vignette",
+    "alt": "Couverture en cours, liteaux et tuiles terre cuite",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d8c9a9cd025979b3",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 603,
+      "height": 452,
+      "source": [
+        640,
+        452
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "640 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,06 fois (source de 603 px après recadrage)"
+    ],
+    "fichiers": [
+      "couverture-chantier-480.webp",
+      "couverture-chantier-640.webp"
+    ],
+    "poids": {
+      "couverture-chantier-480.webp": 52596,
+      "couverture-chantier-640.webp": 79304
+    },
+    "media": "c.media({ nom: 'couverture-chantier', alt: \"Couverture en cours, liteaux et tuiles terre cuite\", cadrage: '50% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/couverture-isolation": {
+    "nom": "grok/couverture-isolation",
+    "source": "grok/isolation-combles.png",
+    "role": "galerie",
+    "alt": "Combles isolés en laine minérale entre les chevrons, sous une fenêtre de toit",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d719677d9e8608b9",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 144,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/couverture-isolation-480.webp",
+      "grok/couverture-isolation-640.webp",
+      "grok/couverture-isolation-960.webp"
+    ],
+    "poids": {
+      "grok/couverture-isolation-480.webp": 36024,
+      "grok/couverture-isolation-640.webp": 62198,
+      "grok/couverture-isolation-960.webp": 122844
+    },
+    "media": "c.media({ nom: 'grok/couverture-isolation', alt: \"Combles isolés en laine minérale entre les chevrons, sous une fenêtre de toit\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/facades-ouverture": {
+    "nom": "grok/facades-ouverture",
+    "source": "grok/facades-ouverture.png",
+    "role": "ouverture",
+    "alt": "Façade fraîchement enduite, finition grattée, encadrement de fenêtre repeint",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b3768794e549543e",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "47% 68%"
+    },
+    "cadrage": "45% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 9.9,
+      "l": 100,
+      "h": 90.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 148,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/facades-ouverture-640.webp",
+      "grok/facades-ouverture-1280.webp",
+      "grok/facades-ouverture-1920.webp",
+      "grok/facades-ouverture-mobile-640.webp",
+      "grok/facades-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/facades-ouverture-640.webp": 22782,
+      "grok/facades-ouverture-1280.webp": 86546,
+      "grok/facades-ouverture-1920.webp": 148764,
+      "grok/facades-ouverture-mobile-640.webp": 78038,
+      "grok/facades-ouverture-mobile-1080.webp": 189690
+    },
+    "media": "c.media({ nom: 'grok/facades-ouverture', alt: \"Façade fraîchement enduite, finition grattée, encadrement de fenêtre repeint\", cadrage: '45% 66%', cadrageMobile: '47% 68%', sizes: '100vw', priorite: true })"
+  },
+  "facades-echafaudage": {
+    "nom": "facades-echafaudage",
+    "source": "recu/travaux-cours-chez-particulier.webp",
+    "role": "galerie",
+    "alt": "Échafaudage avec garde-corps monté contre une façade pendant un ravalement",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "922e3b811899fc4a",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 667,
+      "source": [
+        1000,
+        667
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "facades-echafaudage-480.webp",
+      "facades-echafaudage-640.webp",
+      "facades-echafaudage-960.webp"
+    ],
+    "poids": {
+      "facades-echafaudage-480.webp": 31216,
+      "facades-echafaudage-640.webp": 51576,
+      "facades-echafaudage-960.webp": 100140
+    },
+    "media": "c.media({ nom: 'facades-echafaudage', alt: \"Échafaudage avec garde-corps monté contre une façade pendant un ravalement\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/facades-boiseries": {
+    "nom": "grok/facades-boiseries",
+    "source": "grok/peinture-boiseries.png",
+    "role": "galerie",
+    "alt": "Volets en bois fraîchement repeints, pinceau posé sur le pot",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0780ae7b1a936d35",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 75,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/facades-boiseries-480.webp",
+      "grok/facades-boiseries-640.webp",
+      "grok/facades-boiseries-960.webp"
+    ],
+    "poids": {
+      "grok/facades-boiseries-480.webp": 23678,
+      "grok/facades-boiseries-640.webp": 38914,
+      "grok/facades-boiseries-960.webp": 77054
+    },
+    "media": "c.media({ nom: 'grok/facades-boiseries', alt: \"Volets en bois fraîchement repeints, pinceau posé sur le pot\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/facades-rouleau": {
+    "nom": "grok/facades-rouleau",
+    "source": "grok/facade-rouleau.png",
+    "role": "galerie",
+    "alt": "Rouleau qui pose une couche de peinture de façade sur un enduit lisse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8fd210d318b7109e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "29% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 288,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/facades-rouleau-480.webp",
+      "grok/facades-rouleau-640.webp",
+      "grok/facades-rouleau-960.webp"
+    ],
+    "poids": {
+      "grok/facades-rouleau-480.webp": 34872,
+      "grok/facades-rouleau-640.webp": 77278,
+      "grok/facades-rouleau-960.webp": 174260
+    },
+    "media": "c.media({ nom: 'grok/facades-rouleau', alt: \"Rouleau qui pose une couche de peinture de façade sur un enduit lisse\", cadrage: '29% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/zinguerie-ouverture": {
+    "nom": "grok/zinguerie-ouverture",
+    "source": "grok/gouttiere-zinc.png",
+    "role": "ouverture",
+    "alt": "Gouttière en zinc neuve sous les tuiles, gouttes de pluie en perles",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "35a6bcef3ff3ea41",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "61% 57%"
+    },
+    "cadrage": "63% 42%",
+    "sujet": {
+      "x": 18.8,
+      "y": 5.6,
+      "l": 81.2,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/zinguerie-ouverture-640.webp",
+      "grok/zinguerie-ouverture-1280.webp",
+      "grok/zinguerie-ouverture-1920.webp",
+      "grok/zinguerie-ouverture-mobile-640.webp",
+      "grok/zinguerie-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/zinguerie-ouverture-640.webp": 26860,
+      "grok/zinguerie-ouverture-1280.webp": 76206,
+      "grok/zinguerie-ouverture-1920.webp": 122582,
+      "grok/zinguerie-ouverture-mobile-640.webp": 64664,
+      "grok/zinguerie-ouverture-mobile-1080.webp": 121656
+    },
+    "media": "c.media({ nom: 'grok/zinguerie-ouverture', alt: \"Gouttière en zinc neuve sous les tuiles, gouttes de pluie en perles\", cadrage: '63% 42%', cadrageMobile: '61% 57%', sizes: '100vw', priorite: true })"
+  },
+  "zinguerie-soudure": {
+    "nom": "zinguerie-soudure",
+    "source": "recu/artisan-sandero-couvreurs-40-2.webp",
+    "role": "galerie",
+    "alt": "Soudure d'une gouttière en zinc au fer à souder",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9b869a2430f6bbb5",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "36% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 6,
+      "width": 955,
+      "height": 1194,
+      "source": [
+        955,
+        1200
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "zinguerie-soudure-480.webp",
+      "zinguerie-soudure-640.webp",
+      "zinguerie-soudure-960.webp"
+    ],
+    "poids": {
+      "zinguerie-soudure-480.webp": 24314,
+      "zinguerie-soudure-640.webp": 34284,
+      "zinguerie-soudure-960.webp": 54918
+    },
+    "media": "c.media({ nom: 'zinguerie-soudure', alt: \"Soudure d'une gouttière en zinc au fer à souder\", cadrage: '36% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "zinguerie-cheneau": {
+    "nom": "zinguerie-cheneau",
+    "source": "recu/changement-cheneaux-chez-particulier.webp",
+    "role": "vignette",
+    "alt": "Noue en zinc neuve entre deux pans de tuiles",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "963bc8e8cfd249ea",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "41% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 510,
+      "height": 510,
+      "source": [
+        510,
+        510
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "510 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 510 px après recadrage)"
+    ],
+    "fichiers": [
+      "zinguerie-cheneau-480.webp",
+      "zinguerie-cheneau-640.webp"
+    ],
+    "poids": {
+      "zinguerie-cheneau-480.webp": 52258,
+      "zinguerie-cheneau-640.webp": 74276
+    },
+    "media": "c.media({ nom: 'zinguerie-cheneau', alt: \"Noue en zinc neuve entre deux pans de tuiles\", cadrage: '41% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "zinguerie-pliage": {
+    "nom": "zinguerie-pliage",
+    "source": "recu/creation-cheneaux-entreprise.webp",
+    "role": "vignette",
+    "alt": "Un zingueur plie une feuille de zinc à la plieuse",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6fd4633f5aa43df1",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 510,
+      "height": 510,
+      "source": [
+        510,
+        510
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "510 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 510 px après recadrage)"
+    ],
+    "fichiers": [
+      "zinguerie-pliage-480.webp",
+      "zinguerie-pliage-640.webp"
+    ],
+    "poids": {
+      "zinguerie-pliage-480.webp": 36532,
+      "zinguerie-pliage-640.webp": 50992
+    },
+    "media": "c.media({ nom: 'zinguerie-pliage', alt: \"Un zingueur plie une feuille de zinc à la plieuse\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "charpente-chantier": {
+    "nom": "charpente-chantier",
+    "source": "recu/professionnel-batisse.webp",
+    "role": "galerie",
+    "alt": "Charpente découverte pendant une réfection, un couvreur sur le faîtage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6ffc038e2d026ea3",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "55% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "charpente-chantier-480.webp",
+      "charpente-chantier-640.webp",
+      "charpente-chantier-960.webp"
+    ],
+    "poids": {
+      "charpente-chantier-480.webp": 58262,
+      "charpente-chantier-640.webp": 95518,
+      "charpente-chantier-960.webp": 180874
+    },
+    "media": "c.media({ nom: 'charpente-chantier', alt: \"Charpente découverte pendant une réfection, un couvreur sur le faîtage\", cadrage: '55% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/charpente-combles": {
+    "nom": "grok/charpente-combles",
+    "source": "grok/charpente-bois.png",
+    "role": "galerie",
+    "alt": "Charpente traditionnelle en bois dans des combles, chevrons et liteaux neufs",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9865a6bcc5875d81",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 8.5,
+      "l": 95.5,
+      "h": 91.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 40,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/charpente-combles-480.webp",
+      "grok/charpente-combles-640.webp",
+      "grok/charpente-combles-960.webp"
+    ],
+    "poids": {
+      "grok/charpente-combles-480.webp": 24754,
+      "grok/charpente-combles-640.webp": 37038,
+      "grok/charpente-combles-960.webp": 66340
+    },
+    "media": "c.media({ nom: 'grok/charpente-combles', alt: \"Charpente traditionnelle en bois dans des combles, chevrons et liteaux neufs\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "contact-equipe": {
+    "nom": "contact-equipe",
+    "source": "recu/profesionnel-entreprise-pointant-doigt.webp",
+    "role": "portrait",
+    "alt": "Un couvreur d'Artisan Sandero montre la toiture d'une maison avant le devis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d821ebeb4068cfc6",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 455,
+      "top": 0,
+      "width": 1163,
+      "height": 1454,
+      "source": [
+        1920,
+        1454
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "contact-equipe-480.webp",
+      "contact-equipe-640.webp",
+      "contact-equipe-784.webp"
+    ],
+    "poids": {
+      "contact-equipe-480.webp": 60100,
+      "contact-equipe-640.webp": 101120,
+      "contact-equipe-784.webp": 145646
+    },
+    "media": "c.media({ nom: 'contact-equipe', alt: \"Un couvreur d'Artisan Sandero montre la toiture d'une maison avant le devis\", cadrage: '50% 51%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "grok/introuvable": {
+    "nom": "grok/introuvable",
+    "source": "grok/tuile-introuvable.png",
+    "role": "404",
+    "alt": "Une tuile seule posée dans l'herbe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "411c1a2634bbbaba",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 56%"
+    },
+    "cadrage": "49% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/introuvable-640.webp",
+      "grok/introuvable-1280.webp",
+      "grok/introuvable-1600.webp",
+      "grok/introuvable-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/introuvable-640.webp": 47604,
+      "grok/introuvable-1280.webp": 136302,
+      "grok/introuvable-1600.webp": 183364,
+      "grok/introuvable-mobile-640.webp": 71640
+    },
+    "media": "c.media({ nom: 'grok/introuvable', alt: \"Une tuile seule posée dans l'herbe\", cadrage: '49% 56%', cadrageMobile: '50% 56%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "label-qualibat": {
+    "nom": "label-qualibat",
+    "source": "recu/qualibat-68e578df-640w.webp",
+    "role": "logo-client",
+    "alt": "Qualibat",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "980a0b0b38fbc21a",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-qualibat-160.webp",
+      "label-qualibat-320.webp"
+    ],
+    "poids": {
+      "label-qualibat-160.webp": 3186,
+      "label-qualibat-320.webp": 6678
+    },
+    "media": "c.media({ nom: 'label-qualibat', alt: \"Qualibat\", sizes: '160px' })"
+  },
+  "label-decennale": {
+    "nom": "label-decennale",
+    "source": "recu/garantie-decennale-640w.webp",
+    "role": "logo-client",
+    "alt": "Garantie décennale",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "74e1ea784cbd1b7e",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-decennale-160.webp",
+      "label-decennale-320.webp"
+    ],
+    "poids": {
+      "label-decennale-160.webp": 2732,
+      "label-decennale-320.webp": 5644
+    },
+    "media": "c.media({ nom: 'label-decennale', alt: \"Garantie décennale\", sizes: '160px' })"
+  },
+  "label-hauteurs": {
+    "nom": "label-hauteurs",
+    "source": "recu/toutes-hauteurs-640w.webp",
+    "role": "logo-client",
+    "alt": "Toutes hauteurs",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "d02ff5199e107045",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-hauteurs-160.webp",
+      "label-hauteurs-320.webp"
+    ],
+    "poids": {
+      "label-hauteurs-160.webp": 2666,
+      "label-hauteurs-320.webp": 5120
+    },
+    "media": "c.media({ nom: 'label-hauteurs', alt: \"Toutes hauteurs\", sizes: '160px' })"
+  },
+  "label-artisan": {
+    "nom": "label-artisan",
+    "source": "recu/logotype-label-artisan.webp",
+    "role": "logo-client",
+    "alt": "Label Artisan",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "e10a09010c834036",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-artisan-160.webp",
+      "label-artisan-320.webp"
+    ],
+    "poids": {
+      "label-artisan-160.webp": 1646,
+      "label-artisan-320.webp": 3398
+    },
+    "media": "c.media({ nom: 'label-artisan', alt: \"Label Artisan\", sizes: '160px' })"
+  },
+  "marque-maestria": {
+    "nom": "marque-maestria",
+    "source": "recu/maestria-640w.webp",
+    "role": "logo-client",
+    "alt": "Maestria",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "fc888459463f1fa6",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "marque-maestria-160.webp",
+      "marque-maestria-320.webp"
+    ],
+    "poids": {
+      "marque-maestria-160.webp": 7100,
+      "marque-maestria-320.webp": 19658
+    },
+    "media": "c.media({ nom: 'marque-maestria', alt: \"Maestria\", sizes: '160px' })"
+  },
+  "marque-tollens": {
+    "nom": "marque-tollens",
+    "source": "recu/tollens-640w.webp",
+    "role": "logo-client",
+    "alt": "Tollens",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "97034b3c8420fa61",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "marque-tollens-160.webp",
+      "marque-tollens-320.webp"
+    ],
+    "poids": {
+      "marque-tollens-160.webp": 4116,
+      "marque-tollens-320.webp": 8006
+    },
+    "media": "c.media({ nom: 'marque-tollens', alt: \"Tollens\", sizes: '160px' })"
+  },
+  "marque-sikkens": {
+    "nom": "marque-sikkens",
+    "source": "recu/sikkens-640w.webp",
+    "role": "logo-client",
+    "alt": "Sikkens",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "c39a30c8d2c81961",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "marque-sikkens-160.webp",
+      "marque-sikkens-320.webp"
+    ],
+    "poids": {
+      "marque-sikkens-160.webp": 3364,
+      "marque-sikkens-320.webp": 6698
+    },
+    "media": "c.media({ nom: 'marque-sikkens', alt: \"Sikkens\", sizes: '160px' })"
+  },
+  "marque-velux": {
+    "nom": "marque-velux",
+    "source": "recu/velux-640w.webp",
+    "role": "logo-client",
+    "alt": "Velux",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "83aa637e833352af",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "marque-velux-160.webp",
+      "marque-velux-320.webp"
+    ],
+    "poids": {
+      "marque-velux-160.webp": 2212,
+      "marque-velux-320.webp": 3900
+    },
+    "media": "c.media({ nom: 'marque-velux', alt: \"Velux\", sizes: '160px' })"
+  },
+  "marque-dalep": {
+    "nom": "marque-dalep",
+    "source": "recu/dalep-640w.webp",
+    "role": "logo-client",
+    "alt": "Dalep",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "1af6954b49950acd",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "marque-dalep-160.webp",
+      "marque-dalep-320.webp"
+    ],
+    "poids": {
+      "marque-dalep-160.webp": 4006,
+      "marque-dalep-320.webp": 9498
+    },
+    "media": "c.media({ nom: 'marque-dalep', alt: \"Dalep\", sizes: '160px' })"
+  },
+  "couverture-realisee": {
+    "nom": "couverture-realisee",
+    "source": "recu/travaux-couverture-realises-entreprise.webp",
+    "role": "galerie",
+    "alt": "Toiture en tuiles terre cuite refaite, rive en zinc neuve",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a7c702cd38d393a1",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 647,
+      "top": 0,
+      "width": 1086,
+      "height": 1358,
+      "source": [
+        1920,
+        1358
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "couverture-realisee-480.webp",
+      "couverture-realisee-640.webp",
+      "couverture-realisee-960.webp"
+    ],
+    "poids": {
+      "couverture-realisee-480.webp": 43382,
+      "couverture-realisee-640.webp": 74496,
+      "couverture-realisee-960.webp": 157968
+    },
+    "media": "c.media({ nom: 'couverture-realisee', alt: \"Toiture en tuiles terre cuite refaite, rive en zinc neuve\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  }
+}

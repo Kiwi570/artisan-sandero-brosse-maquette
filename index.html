@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="fr" data-v="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Artisan Sandero : couvreurs à Taverny depuis 2006</title>
+<meta name="description" content="Couverture, zinguerie, peinture, ravalement et charpente à Taverny et alentour. Entreprise familiale, garantie décennale, devis gratuit.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://artisan-sandero-brosse-maquette.vercel.app/">
+<style>:root{--fond:#f5f4f0;--texte:#1b232a;--voile-fond:#1b232a;--ouverture-fond:#1b232a;--menu-fond:#1b232a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/besley-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<style>@font-face{font-family:'Besley';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Besley secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
+<meta name="theme-color" content="#f5f4f0">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Artisan Sandero">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Artisan Sandero : couvreurs à Taverny depuis 2006">
+<meta property="og:description" content="Couverture, zinguerie, peinture, ravalement et charpente à Taverny et alentour. Entreprise familiale, garantie décennale, devis gratuit.">
+<meta property="og:url" content="https://artisan-sandero-brosse-maquette.vercel.app/">
+<meta property="og:image" content="https://artisan-sandero-brosse-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Artisan Sandero, couvreurs à Taverny : vue de drone d&#39;une réfection de toiture">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"Artisan Sandero","legalName":"HORTICA DANY (SANDERO ARTISAN)","url":"https://artisan-sandero-brosse-maquette.vercel.app/","telephone":"+33176292634","foundingDate":"2006","address":{"@type":"PostalAddress","streetAddress":"105 rue du Maréchal Foch","postalCode":"95150","addressLocality":"Taverny","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"20:00"}],"areaServed":["Taverny","Saint-Leu-la-Forêt","Ermont","Eaubonne","Cormeilles-en-Parisis"],"vatID":"FR75492427893","description":"Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement de façades et charpente. Garantie décennale."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="48"><span data-voile-libelle>Accueil</span></div><div class="voile-tuiles"></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-toit" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span></div>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="128" height="64" data-ouverture-objet>
+  <p class="ouverture-nom"><span>Artisan</span> <span class="marque-b">Sandero</span></p>
+  <p class="ouverture-ligne">Couvreurs de père en fils depuis 2006</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Artisan Sandero" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="64" height="32"><span class="marque"><span>Artisan</span> <span class="marque-b">Sandero</span></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/couverture" data-libelle="Couverture">Couverture</a></li><li><a href="/facades" data-libelle="Façades et peinture">Façades et peinture</a></li><li><a href="/zinguerie" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Devis gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/couverture" class="menu-lien" data-libelle="Couverture">Couverture</a></li><li style="--i:2"><a href="/facades" class="menu-lien" data-libelle="Façades et peinture">Façades et peinture</a></li><li style="--i:3"><a href="/zinguerie" class="menu-lien" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33176292634">Appeler 01 76 29 26 34</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-accueil ecran" id="debut">
+  <div class="ouv-texte">
+    <p class="surtitre" data-anime="gsap">Couvreurs à Taverny · de père en fils depuis 2006</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-ligne">Votre toit,</span> <span class="ouv-ligne">entre de bonnes</span> <span class="ouv-ligne">mains depuis 2006.</span></h1>
+    <p class="ouv-intro" data-anime="gsap">Couverture, zinguerie, peinture, ravalement et charpente, partout à Taverny et alentour. Une entreprise familiale, des couvreurs formés chez nous, la garantie décennale.</p>
+    <div class="ouv-actions" data-anime="gsap">
+      <a href="/contact#devis" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander un devis gratuit</a>
+      <a class="lien-tel" href="tel:+33176292634">01 76 29 26 34</a>
+    </div>
+    <p class="ouv-info" data-anime="gsap"><span class="pastille-statut" aria-hidden="true"></span><span data-info-cle data-statut data-statut-court>Du lundi au samedi, de 8 h à 20 h. Fermé le dimanche.</span></p>
+    <ul class="ouv-labels" data-anime="gsap">
+      <li><img src="/assets/images/label-decennale-160.webp" alt="" width="40" height="40">Garantie décennale</li><li><img src="/assets/images/label-qualibat-160.webp" alt="" width="40" height="40">Qualibat</li><li><img src="/assets/images/label-hauteurs-160.webp" alt="" width="40" height="40">Toutes hauteurs</li>
+    </ul>
+  </div>
+  <div class="ouv-visuel">
+    <figure class="media ouv-media" data-prioritaire data-iris-centre data-effet="respire" style="--cadrage:55% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/accueil-drone-mobile-640.webp 640w, /assets/images/accueil-drone-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 56vw">
+    <img src="/assets/images/accueil-drone-1280.webp" srcset="/assets/images/accueil-drone-640.webp 640w, /assets/images/accueil-drone-1280.webp 1280w, /assets/images/accueil-drone-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 56vw" alt="Vue de drone d&#39;une réfection de toiture par Artisan Sandero : la couverture déposée jusqu&#39;aux liteaux" width="1280" height="960" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <span class="ouv-ombre" aria-hidden="true" data-audit-ignorer></span>
+  </div>
+</section>
+<section class="brosse ecran fond-zinc" id="nettoyage" data-moment data-masque-barre aria-labelledby="brosse-titre">
+  <div class="brosse-texte">
+    <p class="surtitre">Nettoyage et démoussage</p>
+    <h2 id="brosse-titre" data-anime="lignes">Un coup de brosse, jamais de jet.</h2>
+    <ol class="brosse-reperes">
+      <li data-repere-brosse="1" class="actif"><strong>À la brosse adaptée</strong><span>Mousses et lichens partent tuile par tuile. Le nettoyeur haute pression abîme les tuiles et réduit leur durée de vie : nous ne l&#39;utilisons pas.</span></li>
+      <li data-repere-brosse="2"><strong>Puis un hydrofuge</strong><span>Un traitement Dalep, à base d&#39;eau ou de résine acrylique siliconée : l&#39;eau perle et file vers la gouttière.</span></li>
+      <li data-repere-brosse="3"><strong>Une fois par an</strong><span>Faites vérifier et nettoyer votre toiture au moins une fois par an. Le printemps et l&#39;automne sont idéaux pour démousser.</span></li>
+    </ol>
+    <figure class="media brosse-photo masque-ecran-bas" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/accueil-brosse-640.webp" srcset="/assets/images/accueil-brosse-480.webp 480w, /assets/images/accueil-brosse-640.webp 640w" sizes="160px" alt="Brosse de couvreur sur des tuiles couvertes de mousse, pendant un démoussage" width="640" height="640" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Sur un chantier : la brosse, tuile par tuile.</figcaption>
+</figure>
+  </div>
+  <div class="brosse-scene" data-brosse>
+    <div class="brosse-cadre">
+      <canvas class="brosse-toit" role="img" aria-label="Un toit de tuiles couvert de mousse, que l&#39;on nettoie à la brosse" data-effet="brosse"></canvas>
+      <span class="brosse-indice" aria-hidden="true"><svg viewBox="0 0 64 64"><circle class="indice-onde" cx="26" cy="18" r="12"/><path class="indice-main" d="M22 40V14a4 4 0 0 1 8 0v16l3-1a4 4 0 0 1 4 2l1 2 3-1a4 4 0 0 1 4 2l1 2 2 0a4 4 0 0 1 4 4v8c0 7-5 12-12 12h-4c-4 0-7-2-9-5l-8-12a4 4 0 0 1 6-5z"/></svg></span>
+    </div>
+    <div class="brosse-barre">
+      <p class="brosse-consigne"><span class="consigne-toucher">Frottez le toit, de gauche à droite.</span><span class="consigne-souris">Passez la brosse sur le toit.</span></p>
+      <div class="brosse-jauge" role="status"><span class="brosse-jauge-libelle">Toit propre</span> <strong data-brosse-pct>0 %</strong><span class="brosse-jauge-barre"><span data-brosse-barre></span></span></div>
+      <div class="brosse-boutons">
+        <button type="button" class="bouton bouton--contour" data-brosse-tout>Nettoyer d&#39;un coup</button>
+        <button type="button" class="bouton bouton--contour" data-brosse-recommencer hidden>Remettre la mousse</button>
+        <a href="/contact?prestation=couverture&amp;besoin=D%C3%A9moussage%20et%20traitement%20hydrofuge#devis" class="bouton" data-libelle="Contact">Demander un démoussage</a>
+      </div>
+      <p class="visuellement-cache" aria-live="polite" data-brosse-annonce></p>
+    </div>
+  </div>
+</section>
+<section class="metiers conteneur" id="metiers">
+  <div class="metiers-tete">
+    <p class="surtitre">Cinq métiers, une seule équipe</p>
+    <h2 data-anime="lignes">Du faîtage à la façade.</h2>
+    <p data-anime>Un seul interlocuteur pour tout ce qui protège votre maison des intempéries.</p>
+  </div>
+  <div class="metiers-grille">
+    <div class="metiers-photos" data-effet="index-photo" aria-hidden="true">
+      <figure class="media metiers-photo actif" data-metier-photo="0" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/metier-couverture-1168.webp" srcset="/assets/images/metier-couverture-480.webp 480w, /assets/images/metier-couverture-640.webp 640w, /assets/images/metier-couverture-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media metiers-photo" data-metier-photo="1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/metier-zinguerie-1168.webp" srcset="/assets/images/metier-zinguerie-480.webp 480w, /assets/images/metier-zinguerie-640.webp 640w, /assets/images/metier-zinguerie-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media metiers-photo" data-grok data-metier-photo="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/metier-peinture-1168.webp" srcset="/assets/images/grok/metier-peinture-480.webp 480w, /assets/images/grok/metier-peinture-640.webp 640w, /assets/images/grok/metier-peinture-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><figure class="media metiers-photo" data-grok data-metier-photo="3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/facades-rouleau-960.webp" srcset="/assets/images/grok/facades-rouleau-480.webp 480w, /assets/images/grok/facades-rouleau-640.webp 640w, /assets/images/grok/facades-rouleau-960.webp 960w" sizes="(max-width: 760px) 100vw, 36vw" alt="" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><figure class="media metiers-photo" data-grok data-metier-photo="4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/metier-charpente-1168.webp" srcset="/assets/images/grok/metier-charpente-480.webp 480w, /assets/images/grok/metier-charpente-640.webp 640w, /assets/images/grok/metier-charpente-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <ol class="metiers-liste" data-anime="cascade">
+      <li class="metier" data-metier="0">
+        <a href="/couverture" data-libelle="Couverture" class="metier-lien">
+          <span class="metier-num">01</span>
+          <span class="metier-corps"><span class="metier-nom">Couverture</span><span class="metier-texte">Pose, rénovation, nettoyage, isolation et fenêtres de toit, sur toits arrondis, plats ou en pente.</span><span class="metier-matieres">Tuile · ardoise · zinc · béton</span></span>
+          <span class="metier-fleche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li><li class="metier" data-metier="1">
+        <a href="/zinguerie" data-libelle="Zinguerie et charpente" class="metier-lien">
+          <span class="metier-num">02</span>
+          <span class="metier-corps"><span class="metier-nom">Zinguerie</span><span class="metier-texte">Gouttières, chéneaux, noues, solins et rives ; cheminées remises en état.</span><span class="metier-matieres">Zinc · aluminium · PVC · acier galvanisé</span></span>
+          <span class="metier-fleche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li><li class="metier" data-metier="2">
+        <a href="/facades#peinture" data-libelle="Façades et peinture" class="metier-lien">
+          <span class="metier-num">03</span>
+          <span class="metier-corps"><span class="metier-nom">Peinture</span><span class="metier-texte">Façades, boiseries et toitures, avec traitement antimousse et deux couches de peinture.</span><span class="metier-matieres">Maestria · Tollens · Sikkens · Dulux Valentine</span></span>
+          <span class="metier-fleche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li><li class="metier" data-metier="3">
+        <a href="/facades" data-libelle="Façades et peinture" class="metier-lien">
+          <span class="metier-num">04</span>
+          <span class="metier-corps"><span class="metier-nom">Ravalement de façades</span><span class="metier-texte">Diagnostic, nettoyage, rebouchage des fissures, enduit et peinture.</span><span class="metier-matieres">Béton · brique · pierre</span></span>
+          <span class="metier-fleche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li><li class="metier" data-metier="4">
+        <a href="/zinguerie#charpente" data-libelle="Zinguerie et charpente" class="metier-lien">
+          <span class="metier-num">05</span>
+          <span class="metier-corps"><span class="metier-nom">Charpente</span><span class="metier-texte">Renforcement, remplacement des pièces et traitement contre les insectes et la mérule.</span><span class="metier-matieres">Voliges · chevrons · liteaux</span></span>
+          <span class="metier-fleche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="preuves fond-ardoise" id="preuves">
+  <div class="conteneur preuves-grille">
+    <div class="preuves-visuel">
+      <figure class="media preuves-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/accueil-charpente-784.webp" srcset="/assets/images/accueil-charpente-480.webp 480w, /assets/images/accueil-charpente-640.webp 640w, /assets/images/accueil-charpente-784.webp 784w" sizes="(max-width: 760px) 100vw, 38vw" alt="Un couvreur sur le faîtage d&#39;une charpente ouverte, sous un ciel bleu" width="784" height="1045" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media preuves-equipe" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/accueil-equipe-1280.webp" srcset="/assets/images/accueil-equipe-480.webp 480w, /assets/images/accueil-equipe-640.webp 640w, /assets/images/accueil-equipe-1280.webp 1280w" sizes="(max-width: 760px) 50vw, 18vw" alt="Un couvreur d&#39;Artisan Sandero, veste au logo, montre la toiture d&#39;une maison" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Les couvreurs portent les couleurs de la maison.</figcaption>
+</figure>
+    </div>
+    <div class="preuves-texte">
+      <p class="surtitre">Ce qui ne se voit pas d&#39;en bas</p>
+      <h2 data-anime="lignes">Une famille, des harnais et une garantie de dix ans.</h2>
+      <p data-anime>Créée en 2006, l&#39;entreprise transmet son savoir-faire de père en fils. Nos couvreurs sont formés chez nous et travaillent attachés, quelle que soit la hauteur.</p>
+      <ul class="labels" data-effet="tampons">
+        <li class="label" style="--i:0">
+          <img src="/assets/images/label-decennale-320.webp" alt="" width="96" height="96" loading="lazy">
+          <span><strong>Garantie décennale</strong>Vos travaux sont couverts pendant dix ans.</span>
+        </li><li class="label" style="--i:1">
+          <img src="/assets/images/label-qualibat-320.webp" alt="" width="96" height="96" loading="lazy">
+          <span><strong>Qualibat</strong>Qualification des entreprises du bâtiment.</span>
+        </li><li class="label" style="--i:2">
+          <img src="/assets/images/label-artisan-320.webp" alt="" width="96" height="96" loading="lazy">
+          <span><strong>Label Artisan</strong>Une entreprise artisanale, inscrite comme telle.</span>
+        </li><li class="label" style="--i:3">
+          <img src="/assets/images/label-hauteurs-320.webp" alt="" width="96" height="96" loading="lazy">
+          <span><strong>Toutes hauteurs</strong>Harnais pour chaque couvreur, trois camions pour le matériel.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="methode conteneur" id="methode">
+  <div class="methode-tete">
+    <p class="surtitre">Comment ça se passe</p>
+    <h2 data-anime="lignes">Six étapes, du premier appel au suivi.</h2>
+  </div>
+  <div class="methode-piste" data-effet="solin">
+    <svg class="solin" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path class="solin-fond" d="M0 40 H1200"/><path class="solin-trait" d="M0 40 H140 L170 18 H340 L370 40 H540 L570 18 H740 L770 40 H940 L970 18 H1200"/></svg>
+    <ol class="etapes">
+      <li class="etape" style="--i:0"><span class="etape-tete"><span class="etape-num">1</span><svg class="etape-icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Vos besoins</h3><p>Vous nous expliquez ce qui vous inquiète : une tuile, une fuite, une façade qui noircit.</p></li><li class="etape" style="--i:1"><span class="etape-tete"><span class="etape-num">2</span><svg class="etape-icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/><path d="M8 10.5h5"/></svg></span><h3>Le diagnostic</h3><p>Nous montons voir la toiture ou la façade et repérons ce qui doit être traité.</p></li><li class="etape" style="--i:2"><span class="etape-tete"><span class="etape-num">3</span><svg class="etape-icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 11h7M9 14.5h7M9 18h4"/></svg></span><h3>Le devis détaillé</h3><p>Un devis gratuit, poste par poste, que nous vous expliquons.</p></li><li class="etape" style="--i:3"><span class="etape-tete"><span class="etape-num">4</span><svg class="etape-icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10q3-4 6 0v9H3z"/><path d="M9 10q3-4 6 0v9H9z"/><path d="M15 10q3-4 6 0v9h-6z"/></svg></span><h3>Les matériaux</h3><p>Tuile, ardoise, zinc, peinture : nous choisissons ensemble ce qui convient à votre maison.</p></li><li class="etape" style="--i:4"><span class="etape-tete"><span class="etape-num">5</span><svg class="etape-icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4l7 7-3 3-7-7z"/><path d="M10 9l-7 7 3 3 7-7"/></svg></span><h3>Les travaux</h3><p>L&#39;équipe réalise le chantier et laisse les lieux propres.</p></li><li class="etape" style="--i:5"><span class="etape-tete"><span class="etape-num">6</span><svg class="etape-icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="M9 15l2 2 4-4"/></svg></span><h3>Conseils et suivi</h3><p>Nous vous disons comment entretenir le travail fait, et restons joignables.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="avis fond-zinc" id="avis">
+  <div class="conteneur">
+    <div class="avis-tete">
+      <p class="surtitre">Ils nous ont confié leur toit</p>
+      <h2 data-anime="lignes">« Il est avec son fils, très accueillant. »</h2>
+      <p data-anime>Neuf avis affichés sur notre site, cinq étoiles chacun, repris de Google et de PagesJaunes.</p>
+    </div>
+    <div class="avis-rail" data-galerie tabindex="0" role="region" aria-label="Avis clients">
+    <ul class="avis-liste" data-effet="etoiles">
+      <li class="avis-carte" style="--i:0">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Entreprise familiale qui nous a inspiré confiance et avec qui le contact est bien passé.&nbsp;»</p></blockquote>
+        <p class="avis-nom">Thierry Berhouet</p>
+      </li><li class="avis-carte" style="--i:1">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Et Super, il est avec son fils, très accueillant, travail, soigné et exemplaire je vous le recommande Artisan Sandero&nbsp;»</p></blockquote>
+        <p class="avis-nom">Joseph Sebag</p>
+      </li><li class="avis-carte" style="--i:2">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Entreprise très réactive sérieuse merci merci beaucoup votre professionnalisme et votre propreté&nbsp;»</p></blockquote>
+        <p class="avis-nom">Lory</p>
+      </li><li class="avis-carte" style="--i:3">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Dany est un artisan très professionnel et digne de confiance.&nbsp;»</p></blockquote>
+        <p class="avis-nom">Carol Cazals</p>
+      </li><li class="avis-carte" style="--i:4">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Merci à l&#39;artisan sandero qui a travaillé sur la toiture de mes parents !&nbsp;»</p></blockquote>
+        <p class="avis-nom">Kim ono</p>
+      </li><li class="avis-carte" style="--i:5">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Excellent travail personne très à l&#39;écoute travail très soigné merci sandero&nbsp;»</p></blockquote>
+        <p class="avis-nom">Cheikh Azaoui</p>
+      </li><li class="avis-carte" style="--i:6">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Je recommande vivement de passer par la societe Sandero.&nbsp;»</p></blockquote>
+        <p class="avis-nom">rayane</p>
+      </li><li class="avis-carte" style="--i:7">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Très satisfaite, du bon travail. Merci Dany.&nbsp;»</p></blockquote>
+        <p class="avis-nom">phil giard</p>
+      </li><li class="avis-carte" style="--i:8">
+        <span class="etoiles" aria-hidden="true"><svg viewBox="0 0 20 20" style="--i:0"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:1"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:2"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:3"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg><svg viewBox="0 0 20 20" style="--i:4"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.9l6-.8z"/></svg></span><span class="visuellement-cache">5 étoiles sur 5</span>
+        <blockquote><p>«&nbsp;Artisan sérieux. Travail rapide et efficace.&nbsp;»</p></blockquote>
+        <p class="avis-nom">agnes</p>
+      </li>
+    </ul>
+    </div>
+  </div>
+</section>
+<section class="zone conteneur" id="zone">
+  <div class="zone-texte">
+    <p class="surtitre">Zone d&#39;intervention</p>
+    <h2 data-anime="lignes">Taverny et les communes voisines.</h2>
+    <p data-anime>L&#39;atelier est au 105 rue du Maréchal Foch, à Taverny. Nous intervenons aussi rapidement après un orage.</p>
+    <ul class="zone-villes" data-anime="cascade"><li class="centre">Taverny</li><li>Saint-Leu-la-Forêt</li><li>Ermont</li><li>Eaubonne</li><li>Cormeilles-en-Parisis</li></ul>
+    <p class="zone-autre">Votre commune n&#39;est pas dans la liste ? Appelez : nous vous dirons si nous pouvons venir. <a href="tel:+33176292634">01 76 29 26 34</a></p>
+  </div>
+  <div class="zone-carte" data-effet="onde-taverny">
+    <svg viewBox="0 0 520 360" role="img" aria-label="Plan schématique : Taverny au centre, Saint-Leu-la-Forêt, Ermont, Eaubonne et Cormeilles-en-Parisis autour">
+      <path class="zone-foret" d="M40 40 C120 10 260 20 330 60 C360 80 320 110 260 104 C180 96 90 90 40 40Z"/>
+      <path class="zone-route" d="M40 350 C120 280 170 170 203 106 C230 50 300 26 400 14"/>
+      <path class="zone-route" d="M70 220 C200 228 330 250 500 262"/>
+      <g class="zone-ondes"><circle cx="203" cy="106" r="20" style="--i:0"/><circle cx="203" cy="106" r="20" style="--i:1"/><circle cx="203" cy="106" r="20" style="--i:2"/></g>
+      <g class="zone-ville centre" transform="translate(203 106)"><circle r="9"/><text x="-16" y="-14" text-anchor="end">Taverny</text></g><g class="zone-ville" transform="translate(288 145)"><circle r="6"/><text x="14" y="5" text-anchor="start">Saint-Leu-la-Forêt</text></g><g class="zone-ville" transform="translate(325 264)"><circle r="6"/><text x="0" y="26" text-anchor="middle">Ermont</text></g><g class="zone-ville" transform="translate(400 255)"><circle r="6"/><text x="0" y="-14" text-anchor="middle">Eaubonne</text></g><g class="zone-ville" transform="translate(131 322)"><circle r="6"/><text x="14" y="5" text-anchor="start">Cormeilles-en-Parisis</text></g>
+    </svg>
+  </div>
+</section>
+<section class="appel-final" id="appel">
+  <figure class="media appel-media" data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/accueil-appel-mobile-640.webp 640w, /assets/images/accueil-appel-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/accueil-appel-1280.webp" srcset="/assets/images/accueil-appel-640.webp 640w, /assets/images/accueil-appel-1280.webp 1280w, /assets/images/accueil-appel-1920.webp 1920w" sizes="100vw" alt="Toiture en tuiles terre cuite refaite, rive en zinc neuve" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="appel-contenu conteneur">
+    <h2 data-anime="lignes">Une tuile qui bouge, une gouttière qui déborde ?</h2>
+    <p data-anime>Décrivez-nous le problème : le devis est gratuit, et nous vous rappelons du lundi au samedi.</p>
+    <p class="appel-actions" data-anime><a href="/contact#devis" class="bouton" data-libelle="Contact" data-survol="magnetique">Demander un devis gratuit</a> <a class="bouton bouton--clair" href="tel:+33176292634">Appeler 01 76 29 26 34</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-ardoise" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="96" height="48">
+      <p class="pied-nom"><span>Artisan</span> <span class="marque-b">Sandero</span></p>
+      <p>Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement et charpente.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Atelier</p>
+      <p>105 rue du Maréchal Foch, 95150 Taverny<br><a href="tel:+33176292634">01 76 29 26 34</a></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Du lundi au samedi, de 8 h à 20 h. Fermé le dimanche.<br><span class="statut" data-statut aria-live="polite"></span></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/couverture" data-libelle="Couverture">Couverture</a></li><li><a href="/facades" data-libelle="Façades et peinture">Façades et peinture</a></li><li><a href="/zinguerie" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+    <p>© Artisan Sandero</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33176292634">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Devis gratuit</a>
+</div>
+</body>
+</html>

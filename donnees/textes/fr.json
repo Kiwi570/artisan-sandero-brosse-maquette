@@ -1,0 +1,437 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Devis gratuit",
+    "appeler": "Appeler",
+    "sommaire": "Le site",
+    "confort": "Pratique",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Couvreurs de père en fils depuis 2006",
+    "nomA": "Artisan",
+    "nomB": "Sandero",
+    "metiers": "Couverture · Peinture · Zinguerie",
+    "horairesTitre": "Horaires",
+    "horaires": "Du lundi au samedi, de 8 h à 20 h. Fermé le dimanche.",
+    "ouvert": "Ouvert aujourd'hui jusqu'à 20 h",
+    "ferme": "Joignable dès 8 h",
+    "fermeDimanche": "Joignable lundi dès 8 h",
+    "adresseTitre": "Atelier",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "zone": "Taverny, Saint-Leu-la-Forêt, Ermont, Eaubonne, Cormeilles-en-Parisis et alentour",
+    "decennale": "Garantie décennale",
+    "piedPhrase": "Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement et charpente.",
+    "devisLien": "Demander un devis gratuit",
+    "legal": "Mentions légales : à compléter · Politique de confidentialité : à compléter"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Artisan Sandero : couvreurs à Taverny depuis 2006",
+      "description": "Couverture, zinguerie, peinture, ravalement et charpente à Taverny et alentour. Entreprise familiale, garantie décennale, devis gratuit.",
+      "nav": "Accueil",
+      "partageAlt": "Artisan Sandero, couvreurs à Taverny : vue de drone d'une réfection de toiture",
+      "accroche": "Votre toit, entre de bonnes mains depuis 2006."
+    },
+    "couverture": {
+      "titre": "Couverture : pose, rénovation et entretien de toiture · Artisan Sandero",
+      "description": "Tuiles, ardoises, zinc et béton : pose, rénovation, nettoyage, isolation et fenêtres de toit à Taverny et alentour.",
+      "nav": "Couverture",
+      "partageAlt": "Un couvreur d'Artisan Sandero sur les liteaux, avant la pose des tuiles",
+      "accroche": "Tuile, ardoise, zinc ou béton : on pose, on répare, on entretient."
+    },
+    "facades": {
+      "titre": "Façades et peinture : ravalement, façades et boiseries · Artisan Sandero",
+      "description": "Ravalement de façades en béton, brique et pierre, peinture de façades, de boiseries et de toiture à Taverny et alentour.",
+      "nav": "Façades et peinture",
+      "partageAlt": "Façade fraîchement enduite, finition grattée",
+      "accroche": "Ravalement, façades et boiseries : une maison qui reprend des couleurs."
+    },
+    "zinguerie": {
+      "titre": "Zinguerie et charpente : gouttières, chéneaux, charpente bois · Artisan Sandero",
+      "description": "Gouttières en zinc, aluminium, PVC ou acier galvanisé, chéneaux, noues et solins ; charpente bois, renforcement et traitements à Taverny.",
+      "nav": "Zinguerie et charpente",
+      "partageAlt": "Gouttière en zinc neuve sous les tuiles",
+      "accroche": "Ce qui guide l'eau et ce qui porte le toit."
+    },
+    "contact": {
+      "titre": "Devis gratuit et contact · Artisan Sandero",
+      "description": "Demandez un devis gratuit pour vos travaux de toiture, de façade ou de charpente. Du lundi au samedi, de 8 h à 20 h.",
+      "nav": "Contact",
+      "partageAlt": "Demander un devis à Artisan Sandero",
+      "accroche": "Votre devis gratuit en trois étapes."
+    },
+    "404": {
+      "titre": "Page introuvable · Artisan Sandero",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Une tuile seule dans l'herbe",
+      "accroche": "Cette tuile a glissé du toit."
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Couvreurs à Taverny · de père en fils depuis 2006",
+      "titre1": "Votre toit,",
+      "titre2": "entre de bonnes",
+      "titre3": "mains depuis 2006.",
+      "texte": "Couverture, zinguerie, peinture, ravalement et charpente, partout à Taverny et alentour. Une entreprise familiale, des couvreurs formés chez nous, la garantie décennale.",
+      "action": "Demander un devis gratuit",
+      "alt": "Vue de drone d'une réfection de toiture par Artisan Sandero : la couverture déposée jusqu'aux liteaux",
+      "legende": "Une réfection en cours, vue du ciel."
+    },
+    "brosse": {
+      "surtitre": "Nettoyage et démoussage",
+      "titre": "Un coup de brosse, jamais de jet.",
+      "consigne": "Frottez le toit, de gauche à droite.",
+      "consigneSouris": "Passez la brosse sur le toit.",
+      "jauge": "Toit propre",
+      "r1Titre": "À la brosse adaptée",
+      "r1": "Mousses et lichens partent tuile par tuile. Le nettoyeur haute pression abîme les tuiles et réduit leur durée de vie : nous ne l'utilisons pas.",
+      "r2Titre": "Puis un hydrofuge",
+      "r2": "Un traitement Dalep, à base d'eau ou de résine acrylique siliconée : l'eau perle et file vers la gouttière.",
+      "r3Titre": "Une fois par an",
+      "r3": "Faites vérifier et nettoyer votre toiture au moins une fois par an. Le printemps et l'automne sont idéaux pour démousser.",
+      "nettoyer": "Nettoyer d'un coup",
+      "recommencer": "Remettre la mousse",
+      "action": "Demander un démoussage",
+      "etatPropre": "Toit propre : l'hydrofuge est posé, la pluie perle.",
+      "aria": "Un toit de tuiles couvert de mousse, que l'on nettoie à la brosse",
+      "photoAlt": "Brosse de couvreur sur des tuiles couvertes de mousse, pendant un démoussage",
+      "photoLegende": "Sur un chantier : la brosse, tuile par tuile."
+    },
+    "metiers": {
+      "surtitre": "Cinq métiers, une seule équipe",
+      "titre": "Du faîtage à la façade.",
+      "texte": "Un seul interlocuteur pour tout ce qui protège votre maison des intempéries.",
+      "voir": "Voir le métier",
+      "m1": "Couverture",
+      "m1t": "Pose, rénovation, nettoyage, isolation et fenêtres de toit, sur toits arrondis, plats ou en pente.",
+      "m1m": "Tuile · ardoise · zinc · béton",
+      "m2": "Zinguerie",
+      "m2t": "Gouttières, chéneaux, noues, solins et rives ; cheminées remises en état.",
+      "m2m": "Zinc · aluminium · PVC · acier galvanisé",
+      "m3": "Peinture",
+      "m3t": "Façades, boiseries et toitures, avec traitement antimousse et deux couches de peinture.",
+      "m3m": "Maestria · Tollens · Sikkens · Dulux Valentine",
+      "m4": "Ravalement de façades",
+      "m4t": "Diagnostic, nettoyage, rebouchage des fissures, enduit et peinture.",
+      "m4m": "Béton · brique · pierre",
+      "m5": "Charpente",
+      "m5t": "Renforcement, remplacement des pièces et traitement contre les insectes et la mérule.",
+      "m5m": "Voliges · chevrons · liteaux"
+    },
+    "preuves": {
+      "surtitre": "Ce qui ne se voit pas d'en bas",
+      "titre": "Une famille, des harnais et une garantie de dix ans.",
+      "texte": "Créée en 2006, l'entreprise transmet son savoir-faire de père en fils. Nos couvreurs sont formés chez nous et travaillent attachés, quelle que soit la hauteur.",
+      "p1": "Garantie décennale",
+      "p1t": "Vos travaux sont couverts pendant dix ans.",
+      "p2": "Qualibat",
+      "p2t": "Qualification des entreprises du bâtiment.",
+      "p3": "Label Artisan",
+      "p3t": "Une entreprise artisanale, inscrite comme telle.",
+      "p4": "Toutes hauteurs",
+      "p4t": "Harnais pour chaque couvreur, trois camions pour le matériel.",
+      "alt": "Un couvreur sur le faîtage d'une charpente ouverte, sous un ciel bleu",
+      "equipeAlt": "Un couvreur d'Artisan Sandero, veste au logo, montre la toiture d'une maison",
+      "equipeLegende": "Les couvreurs portent les couleurs de la maison."
+    },
+    "methode": {
+      "surtitre": "Comment ça se passe",
+      "titre": "Six étapes, du premier appel au suivi.",
+      "e1": "Vos besoins",
+      "e1t": "Vous nous expliquez ce qui vous inquiète : une tuile, une fuite, une façade qui noircit.",
+      "e2": "Le diagnostic",
+      "e2t": "Nous montons voir la toiture ou la façade et repérons ce qui doit être traité.",
+      "e3": "Le devis détaillé",
+      "e3t": "Un devis gratuit, poste par poste, que nous vous expliquons.",
+      "e4": "Les matériaux",
+      "e4t": "Tuile, ardoise, zinc, peinture : nous choisissons ensemble ce qui convient à votre maison.",
+      "e5": "Les travaux",
+      "e5t": "L'équipe réalise le chantier et laisse les lieux propres.",
+      "e6": "Conseils et suivi",
+      "e6t": "Nous vous disons comment entretenir le travail fait, et restons joignables."
+    },
+    "avis": {
+      "surtitre": "Ils nous ont confié leur toit",
+      "titre": "« Il est avec son fils, très accueillant. »",
+      "texte": "Neuf avis affichés sur notre site, cinq étoiles chacun, repris de Google et de PagesJaunes.",
+      "etoiles": "5 étoiles sur 5"
+    },
+    "zone": {
+      "surtitre": "Zone d'intervention",
+      "titre": "Taverny et les communes voisines.",
+      "texte": "L'atelier est au 105 rue du Maréchal Foch, à Taverny. Nous intervenons aussi rapidement après un orage.",
+      "carteAria": "Plan schématique : Taverny au centre, Saint-Leu-la-Forêt, Ermont, Eaubonne et Cormeilles-en-Parisis autour",
+      "autre": "Votre commune n'est pas dans la liste ? Appelez : nous vous dirons si nous pouvons venir."
+    },
+    "appel": {
+      "titre": "Une tuile qui bouge, une gouttière qui déborde ?",
+      "texte": "Décrivez-nous le problème : le devis est gratuit, et nous vous rappelons du lundi au samedi.",
+      "action": "Demander un devis gratuit",
+      "alt": "Toiture en tuiles terre cuite refaite, rive en zinc neuve"
+    }
+  },
+  "couverture": {
+    "tete": {
+      "surtitre": "Couverture",
+      "titre": "Tuile, ardoise, zinc ou béton : on pose, on répare, on entretient.",
+      "texte": "Toits arrondis, plats ou en pente, en neuf comme en rénovation, à Taverny et alentour.",
+      "action": "Demander un devis couverture",
+      "info": "Intervention rapide après un orage",
+      "alt": "Un couvreur sur les liteaux, les tuiles orange en piles, avant la pose"
+    },
+    "durees": {
+      "surtitre": "Combien de temps dure un toit ?",
+      "titre": "Quatre couvertures, quatre durées de vie.",
+      "texte": "Des ordres de grandeur, pour un toit bien posé et entretenu.",
+      "terre": "Tuile terre cuite",
+      "terreV": "environ 50 ans",
+      "ardoise": "Ardoise",
+      "ardoiseV": "75 ans",
+      "zinc": "Zinc",
+      "zincV": "environ 40 ans",
+      "beton": "Tuile béton",
+      "betonV": "30 à 50 ans"
+    },
+    "pose": {
+      "titre": "La pose, de la gouttière au faîtage.",
+      "texte": "Écran sous toiture, liteaux, puis les tuiles ou les ardoises rang par rang : nous posons toutes les couvertures, sur toits arrondis, plats ou en pente.",
+      "alt": "Couverture en cours, liteaux et tuiles terre cuite"
+    },
+    "renovation": {
+      "titre": "La rénovation, sans tout refaire.",
+      "texte": "Tuiles cassées remplacées, faîtages, arêtiers et pieds de cheminée repris au mortier : on répare ce qui fuit avant que l'eau n'abîme la charpente.",
+      "alt": "Rénovation de toiture : écran sous toiture et liteaux neufs autour d'une fenêtre de toit",
+      "faitageAlt": "Un couvreur scelle les faîtières au sommet d'une toiture"
+    },
+    "nettoyage": {
+      "titre": "Le nettoyage, à la brosse et sans jet.",
+      "texte": "Démoussage à la brosse métallique adaptée, traitement hydrofuge Dalep, puis, si la tuile est usée, un revêtement de toiture (Cimentol, Duralex, Neper Toiture, Hordo, ProtecToit) posé sur un accrocheur. Vérifiez votre toit au moins une fois par an."
+    },
+    "isolation": {
+      "titre": "L'isolation, par dessous ou par dessus.",
+      "texte": "Combles perdus ou aménageables, isolés par l'intérieur ou par l'extérieur, en laine de verre ou de roche.",
+      "alt": "Combles isolés en laine minérale entre les chevrons, sous une fenêtre de toit"
+    },
+    "fenetres": {
+      "titre": "Les fenêtres de toit, posées étanches.",
+      "texte": "Pose, réparation et étanchéité de fenêtres de toit Velux et de châssis « parisiens ».",
+      "alt": "Fenêtre de toit neuve posée entre les liteaux, avant la couverture"
+    },
+    "faq": {
+      "titre": "Questions sur votre toit",
+      "q1": "Quand démousser sa toiture ?",
+      "r1": "Au printemps ou à l'automne, par temps sec. Faites vérifier et nettoyer la toiture au moins une fois par an.",
+      "q2": "Pourquoi pas de nettoyeur haute pression ?",
+      "r2": "Le jet abîme la surface des tuiles et réduit leur durée de vie. Nous nettoyons à la brosse adaptée, puis nous posons un hydrofuge.",
+      "q3": "Que faire après un orage ?",
+      "r3": "Appelez-nous : nous intervenons rapidement pour mettre la toiture hors d'eau, puis nous faisons le devis de la réparation."
+    },
+    "appel": {
+      "titre": "Un toit à refaire ou à réparer ?",
+      "action": "Demander un devis couverture"
+    }
+  },
+  "facades": {
+    "tete": {
+      "surtitre": "Façades et peinture",
+      "titre": "Une maison qui reprend des couleurs.",
+      "texte": "Ravalement de façades en béton, brique et pierre ; peinture de façades, de boiseries et de toiture.",
+      "action": "Demander un devis façade",
+      "info": "Saisons idéales : printemps et automne",
+      "alt": "Façade fraîchement enduite, finition grattée, encadrement de fenêtre repeint"
+    },
+    "etapes": {
+      "surtitre": "Ravalement de façade",
+      "titre": "Cinq étapes, une façade neuve.",
+      "e1": "Diagnostic",
+      "e1t": "Nous repérons les fissures, les zones abîmées et la nature du support.",
+      "e2": "Nettoyage",
+      "e2t": "Saletés, mousses et impuretés sont retirées avant tout enduit.",
+      "e3": "Rebouchage",
+      "e3t": "Les fissures sont reprises avec des enduits grattés puis projetés.",
+      "e4": "Enduit protecteur",
+      "e4t": "Un enduit adapté au support, minéral, organique ou à la chaux.",
+      "e5": "Peinture",
+      "e5t": "Une peinture de façade adaptée : acrylique, siloxane ou pliolite.",
+      "alt": "Échafaudage avec garde-corps monté contre une façade pendant un ravalement",
+      "avant": "Avant les travaux"
+    },
+    "finitions": {
+      "titre": "Quatre finitions au choix.",
+      "texte": "Sur béton, brique ou pierre, l'enduit se termine comme vous le voulez.",
+      "f1": "Lisse",
+      "f2": "Grattée",
+      "f3": "Talochée",
+      "f4": "Projetée"
+    },
+    "peinture": {
+      "titre": "La peinture, du sol au toit.",
+      "facade": "Façades",
+      "facadeT": "Peintures acryliques ou siloxanes : aspect neuf, protection contre l'humidité, meilleure isolation thermique.",
+      "boiseries": "Boiseries",
+      "boiseriesT": "Peintures microporeuses pour volets, portes et avant-toits : contre les intempéries, l'humidité, les UV et les nuisibles.",
+      "toiture": "Toiture",
+      "toitureT": "Une couche d'accrochage primaire, puis la peinture : elle protège les tuiles des intempéries, des UV et de la corrosion.",
+      "rouleauAlt": "Rouleau qui pose une couche de peinture de façade sur un enduit lisse",
+      "boiseriesAlt": "Volets en bois fraîchement repeints, pinceau posé sur le pot"
+    },
+    "marques": {
+      "titre": "Des peintures de marques reconnues.",
+      "texte": "Maestria, Tollens, Dulux Valentine et Sikkens : un résultat qui dure."
+    },
+    "faq": {
+      "titre": "Questions sur votre façade",
+      "q1": "Le ravalement est-il obligatoire ?",
+      "r1": "Il l'est dans les communes qui l'imposent par arrêté, en général tous les dix ans. Renseignez-vous auprès de votre mairie : nous vous aidons à préparer le dossier.",
+      "q2": "Quelle saison choisir ?",
+      "r2": "Le printemps ou l'automne : ni gel ni forte chaleur, l'enduit et la peinture sèchent bien.",
+      "q3": "Comment se prépare une peinture ?",
+      "r3": "En trois temps : nettoyage, réparation des fissures et des trous, puis une sous-couche adaptée au support."
+    },
+    "appel": {
+      "titre": "Le printemps est la bonne saison pour une façade.",
+      "texte": "Prenez date dès maintenant : le diagnostic et le devis sont gratuits.",
+      "action": "Demander un devis façade"
+    }
+  },
+  "zinguerie": {
+    "tete": {
+      "surtitre": "Zinguerie et charpente",
+      "titre": "Ce qui guide l'eau, et ce qui porte le toit.",
+      "texte": "Gouttières, chéneaux, noues, solins et cheminées ; charpente bois renforcée, remplacée et traitée.",
+      "action": "Demander un devis zinguerie",
+      "info": "Soudure à chaud ou à froid, sur mesure",
+      "alt": "Gouttière en zinc neuve sous les tuiles, gouttes de pluie en perles"
+    },
+    "gouttieres": {
+      "surtitre": "Gouttières",
+      "titre": "Quatre matériaux, une seule règle : que l'eau parte.",
+      "texte": "Pose, remplacement et entretien de gouttières, soudées à chaud ou à froid.",
+      "zinc": "Zinc",
+      "zincT": "Le classique des toits de la région, soudé sur place.",
+      "alu": "Aluminium",
+      "aluT": "Léger, sans rouille, en grande longueur.",
+      "pvc": "PVC",
+      "pvcT": "Économique et simple à entretenir.",
+      "acier": "Acier galvanisé",
+      "acierT": "Robuste, pour les grandes longueurs exposées.",
+      "alt": "Soudure d'une gouttière en zinc au fer à souder"
+    },
+    "pieces": {
+      "titre": "Chéneaux, noues, solins et rives.",
+      "texte": "Les pièces de zinc qui font la jonction entre deux pans, contre un mur ou en bord de toit : posées ou remplacées sur mesure.",
+      "noueAlt": "Noue en zinc neuve entre deux pans de tuiles",
+      "pliageAlt": "Un zingueur plie une feuille de zinc à la plieuse"
+    },
+    "cheminee": {
+      "titre": "La cheminée, remise d'aplomb.",
+      "texte": "Dépose, reconstruction et repose de la cheminée sur le toit, puis un enduit ou une plaque de zinc pour renforcer la structure."
+    },
+    "signes": {
+      "titre": "Quatre signes qu'il faut changer la zinguerie.",
+      "s1": "Des fuites fréquentes",
+      "s2": "De la rouille",
+      "s3": "Des déformations visibles",
+      "s4": "Des joints abîmés",
+      "texte": "Entre deux, nettoyez les gouttières régulièrement : débris retirés, corrosion et fissures contrôlées."
+    },
+    "charpente": {
+      "surtitre": "Charpente",
+      "titre": "Une charpente solide pour des décennies.",
+      "texte": "Charpente bois traditionnelle : nous évaluons son état, la renforçons et remplaçons les pièces abîmées.",
+      "pieces": "Voliges, chevrons, liteaux : chaque pièce abîmée est remplacée.",
+      "traitement": "Traitements préventifs et curatifs contre les insectes xylophages et la mérule, par pulvérisation et injection.",
+      "ventilation": "Une bonne ventilation des combles limite l'humidité qui fait pourrir le bois.",
+      "chantierAlt": "Charpente découverte pendant une réfection, un couvreur sur le faîtage",
+      "comblesAlt": "Charpente traditionnelle en bois dans des combles, chevrons et liteaux neufs"
+    },
+    "faq": {
+      "titre": "Questions sur la zinguerie et la charpente",
+      "q1": "Comment entretenir ses gouttières ?",
+      "r1": "Retirez feuilles et débris régulièrement, et faites contrôler la corrosion et les joints.",
+      "q2": "Quels signes sur une charpente ?",
+      "r2": "Du bois qui s'effrite, de la poussière de bois, des taches d'humidité ou un toit qui se creuse : faites-la évaluer.",
+      "q3": "Comment protéger le bois ?",
+      "r3": "Par des traitements insecticides et fongicides, et une ventilation suffisante des combles."
+    },
+    "appel": {
+      "titre": "Une gouttière qui déborde, une poutre qui inquiète ?",
+      "action": "Demander un devis"
+    }
+  },
+  "contact": {
+    "tete": {
+      "surtitre": "Devis gratuit",
+      "titre": "Décrivez-nous votre toit.",
+      "texte": "Trois étapes, deux minutes : nous vous rappelons pour fixer le diagnostic.",
+      "appeler": "Ou appelez le 01 76 29 26 34"
+    },
+    "form": {
+      "etapes": "Étape {n} sur 3",
+      "e1": "Les travaux",
+      "e2": "La maison",
+      "e3": "Vos coordonnées",
+      "prestation": "Prestation souhaitée",
+      "p1": "Couverture",
+      "p2": "Peinture",
+      "p3": "Zinguerie",
+      "p4": "Ravalement de façades",
+      "p5": "Charpente",
+      "toiture": "Type de toiture",
+      "t1": "Tuile terre cuite",
+      "t2": "Tuile béton",
+      "t3": "Ardoise",
+      "t4": "Zinc",
+      "t5": "Autre ou je ne sais pas",
+      "besoin": "Ce qui vous amène",
+      "besoinAide": "Par exemple : une tuile cassée, de la mousse, une fuite après l'orage.",
+      "etages": "Nombre d'étages",
+      "etagesAide": "Il nous permet de prévoir la bonne échelle.",
+      "etage0": "Plain-pied",
+      "etage1": "1 étage",
+      "etage2": "2 étages",
+      "etage3": "3 étages ou plus",
+      "echelle": "Échelle prévue pour : {e}",
+      "adresse": "Adresse des travaux",
+      "ville": "Ville",
+      "cp": "Code postal",
+      "nom": "Votre nom",
+      "tel": "Votre téléphone",
+      "email": "Votre e-mail (facultatif)",
+      "message": "Un message ? (facultatif)",
+      "suivant": "Continuer",
+      "precedent": "Retour",
+      "envoyer": "Envoyer ma demande",
+      "recap": "Votre demande",
+      "recapVide": "Choisissez une prestation pour commencer.",
+      "donnees": "Vos données servent seulement à répondre à votre demande de devis. <a href=\"#pied\">Politique de confidentialité</a> : à compléter.",
+      "simule": "Maquette : rien n'a été envoyé. Sur le vrai site, Artisan Sandero vous rappellerait.",
+      "besoinDemoussage": "Démoussage et traitement hydrofuge"
+    },
+    "infos": {
+      "titre": "Nous joindre",
+      "telephone": "Téléphone",
+      "horaires": "Horaires",
+      "adresse": "Adresse",
+      "zone": "Zone d'intervention",
+      "alt": "Un couvreur d'Artisan Sandero montre la toiture d'une maison avant le devis"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette tuile a glissé du toit.",
+    "texte": "La page que vous cherchez n'existe pas ou plus. Nous la remettrons en place ; en attendant, repartez de l'accueil.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Une tuile seule posée dans l'herbe"
+  }
+}

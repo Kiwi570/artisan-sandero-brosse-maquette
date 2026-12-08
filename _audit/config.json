@@ -1,0 +1,40 @@
+{
+ "siteActuel": "www.artisan-sandero.fr",
+ "pagesTypes": [
+  "/",
+  "/couverture",
+  "/facades",
+  "/zinguerie",
+  "/contact"
+ ],
+ "effets": [
+  "brosse",
+  "respire",
+  "index-photo",
+  "tampons",
+  "solin",
+  "etoiles",
+  "onde-taverny",
+  "durees",
+  "rangs",
+  "bandes-facade",
+  "rouleau",
+  "goutte",
+  "signes",
+  "chevrons",
+  "echelle",
+  "tuile-404",
+  "saisons"
+ ],
+ "lieuxReels": [
+  "Taverny",
+  "Saint-Leu-la-Forêt",
+  "Ermont",
+  "Eaubonne",
+  "Cormeilles-en-Parisis",
+  "Belbeuf"
+ ],
+ "momentGestes": [
+  "[data-brosse-tout]"
+ ]
+}

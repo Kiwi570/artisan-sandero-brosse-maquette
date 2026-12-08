@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr" data-v="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devis gratuit et contact · Artisan Sandero</title>
+<meta name="description" content="Demandez un devis gratuit pour vos travaux de toiture, de façade ou de charpente. Du lundi au samedi, de 8 h à 20 h.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://artisan-sandero-brosse-maquette.vercel.app/contact">
+<style>:root{--fond:#f5f4f0;--texte:#1b232a;--voile-fond:#1b232a;--ouverture-fond:#1b232a;--menu-fond:#1b232a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/besley-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<style>@font-face{font-family:'Besley';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Besley secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
+<meta name="theme-color" content="#f5f4f0">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Artisan Sandero">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Devis gratuit et contact · Artisan Sandero">
+<meta property="og:description" content="Demandez un devis gratuit pour vos travaux de toiture, de façade ou de charpente. Du lundi au samedi, de 8 h à 20 h.">
+<meta property="og:url" content="https://artisan-sandero-brosse-maquette.vercel.app/contact">
+<meta property="og:image" content="https://artisan-sandero-brosse-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Demander un devis à Artisan Sandero">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"Artisan Sandero","legalName":"HORTICA DANY (SANDERO ARTISAN)","url":"https://artisan-sandero-brosse-maquette.vercel.app/","telephone":"+33176292634","foundingDate":"2006","address":{"@type":"PostalAddress","streetAddress":"105 rue du Maréchal Foch","postalCode":"95150","addressLocality":"Taverny","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"20:00"}],"areaServed":["Taverny","Saint-Leu-la-Forêt","Ermont","Eaubonne","Cormeilles-en-Parisis"],"vatID":"FR75492427893","description":"Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement de façades et charpente. Garantie décennale."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="48"><span data-voile-libelle>Contact</span></div><div class="voile-tuiles"></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-toit" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span></div>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="128" height="64" data-ouverture-objet>
+  <p class="ouverture-nom"><span>Artisan</span> <span class="marque-b">Sandero</span></p>
+  <p class="ouverture-ligne">Couvreurs de père en fils depuis 2006</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Artisan Sandero" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="64" height="32"><span class="marque"><span>Artisan</span> <span class="marque-b">Sandero</span></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/couverture" data-libelle="Couverture">Couverture</a></li><li><a href="/facades" data-libelle="Façades et peinture">Façades et peinture</a></li><li><a href="/zinguerie" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Devis gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/couverture" class="menu-lien" data-libelle="Couverture">Couverture</a></li><li style="--i:2"><a href="/facades" class="menu-lien" data-libelle="Façades et peinture">Façades et peinture</a></li><li style="--i:3"><a href="/zinguerie" class="menu-lien" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33176292634">Appeler 01 76 29 26 34</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="devis conteneur" id="debut" data-page-ouverture>
+  <div class="devis-tete">
+    <p class="surtitre" data-anime="gsap">Devis gratuit</p>
+    <h1 data-anime="gsap">Décrivez-nous votre toit.</h1>
+    <p class="ouv-page-intro" data-anime="gsap">Trois étapes, deux minutes : nous vous rappelons pour fixer le diagnostic.</p>
+    <p class="devis-appel" data-anime="gsap"><a class="lien-tel" href="tel:+33176292634" data-action-principale>Ou appelez le 01 76 29 26 34</a> <span class="ouv-info"><span class="pastille-statut" aria-hidden="true"></span><span data-statut data-info-cle>Du lundi au samedi, de 8 h à 20 h. Fermé le dimanche.</span></span></p>
+  </div>
+  <div class="devis-grille" id="devis">
+    <form class="devis-form" data-formulaire data-etapes action="#" novalidate>
+      <ol class="devis-progression" aria-hidden="true" data-anime="cascade"><li data-pas="1" class=&quot;actif&quot;><span>1</span>Les travaux</li><li data-pas="2"><span>2</span>La maison</li><li data-pas="3"><span>3</span>Vos coordonnées</li></ol>
+      <p class="devis-compte" aria-live="polite" data-compte data-modele="Étape {n} sur 3">Étape 1 sur 3</p>
+      <fieldset class="devis-etape" data-etape="1">
+        <legend>Les travaux</legend>
+        <div class="champ"><p class="champ-titre" id="l-prestation">Prestation souhaitée</p>
+          <div class="choix-grille" role="radiogroup" aria-labelledby="l-prestation"><label class="choix"><input type="radio" name="prestation" value="couverture" required><span>Couverture</span></label><label class="choix"><input type="radio" name="prestation" value="peinture"><span>Peinture</span></label><label class="choix"><input type="radio" name="prestation" value="zinguerie"><span>Zinguerie</span></label><label class="choix"><input type="radio" name="prestation" value="ravalement"><span>Ravalement de façades</span></label><label class="choix"><input type="radio" name="prestation" value="charpente"><span>Charpente</span></label></div></div>
+        <div class="champ"><p class="champ-titre" id="l-toiture">Type de toiture</p>
+          <div class="choix-grille" role="radiogroup" aria-labelledby="l-toiture"><label class="choix"><input type="radio" name="toiture" value="terre-cuite"><span>Tuile terre cuite</span></label><label class="choix"><input type="radio" name="toiture" value="beton"><span>Tuile béton</span></label><label class="choix"><input type="radio" name="toiture" value="ardoise"><span>Ardoise</span></label><label class="choix"><input type="radio" name="toiture" value="zinc"><span>Zinc</span></label><label class="choix"><input type="radio" name="toiture" value="autre"><span>Autre ou je ne sais pas</span></label></div></div>
+        <div class="champ"><label for="f-besoin">Ce qui vous amène</label><textarea id="f-besoin" name="besoin" rows="3" aria-describedby="a-besoin"></textarea><p class="champ-aide" id="a-besoin">Par exemple : une tuile cassée, de la mousse, une fuite après l&#39;orage.</p></div>
+      </fieldset>
+      <fieldset class="devis-etape" data-etape="2" hidden>
+        <legend>La maison</legend>
+        <div class="champ"><p class="champ-titre" id="l-etages">Nombre d&#39;étages</p>
+          <div class="choix-grille choix-grille--4" role="radiogroup" aria-labelledby="l-etages" aria-describedby="a-etages"><label class="choix"><input type="radio" name="etages" value="0" required><span>Plain-pied</span></label><label class="choix"><input type="radio" name="etages" value="1"><span>1 étage</span></label><label class="choix"><input type="radio" name="etages" value="2"><span>2 étages</span></label><label class="choix"><input type="radio" name="etages" value="3"><span>3 étages ou plus</span></label></div>
+          <p class="champ-aide" id="a-etages">Il nous permet de prévoir la bonne échelle.</p></div>
+        <div class="champ"><label for="f-adresse">Adresse des travaux</label><input id="f-adresse" name="adresse" autocomplete="street-address"></div>
+        <div class="champ-ligne">
+          <div class="champ"><label for="f-ville">Ville</label><input id="f-ville" name="ville" autocomplete="address-level2" required></div>
+          <div class="champ"><label for="f-cp">Code postal</label><input id="f-cp" name="cp" inputmode="numeric" autocomplete="postal-code"></div>
+        </div>
+      </fieldset>
+      <fieldset class="devis-etape" data-etape="3" hidden>
+        <legend>Vos coordonnées</legend>
+        <div class="champ"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ"><label for="f-tel">Votre téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
+        <div class="champ"><label for="f-email">Votre e-mail (facultatif)</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+        <div class="champ"><label for="f-message">Un message ? (facultatif)</label><textarea id="f-message" name="message" rows="3"></textarea></div>
+        <p class="mention-donnees">Vos données servent seulement à répondre à votre demande de devis. <a href="#pied">Politique de confidentialité</a> : à compléter.</p>
+      </fieldset>
+      <div class="devis-boutons">
+        <button type="button" class="bouton bouton--contour" data-precedent hidden>Retour</button>
+        <button type="button" class="bouton" data-suivant>Continuer</button>
+        <button type="submit" class="bouton" data-envoyer hidden>Envoyer ma demande</button>
+      </div>
+      <p class="devis-message" data-message-envoi data-texte="Maquette : rien n&#39;a été envoyé. Sur le vrai site, Artisan Sandero vous rappellerait." role="status" tabindex="-1" hidden></p>
+    </form>
+    <aside class="devis-recap" aria-label="Votre demande">
+      <div class="recap-dessin" data-effet="echelle" data-iris-centre aria-hidden="true">
+        <svg viewBox="0 0 240 240">
+          <g class="re-maison"><path class="re-toit" d="M28 98 L120 36 L212 98 Z"/><rect class="re-mur" x="44" y="98" width="152" height="122"/><rect class="re-fenetre" x="66" y="122" width="30" height="34"/><rect class="re-fenetre" x="144" y="122" width="30" height="34"/><rect class="re-porte" x="104" y="168" width="32" height="52"/></g>
+          <g class="re-echelle"><rect x="210" y="0" width="5" height="240"/><rect x="232" y="0" width="5" height="240"/><rect x="212" y="10" width="24" height="4"/><rect x="212" y="28" width="24" height="4"/><rect x="212" y="46" width="24" height="4"/><rect x="212" y="64" width="24" height="4"/><rect x="212" y="82" width="24" height="4"/><rect x="212" y="100" width="24" height="4"/><rect x="212" y="118" width="24" height="4"/><rect x="212" y="136" width="24" height="4"/><rect x="212" y="154" width="24" height="4"/><rect x="212" y="172" width="24" height="4"/><rect x="212" y="190" width="24" height="4"/><rect x="212" y="208" width="24" height="4"/><rect x="212" y="226" width="24" height="4"/></g>
+          <line class="re-sol" x1="0" y1="220" x2="240" y2="220"/>
+        </svg>
+      </div>
+      <p class="recap-titre">Votre demande</p>
+      <p class="recap-echelle" data-echelle-texte data-modele="Échelle prévue pour : {e}" data-defaut="Il nous permet de prévoir la bonne échelle.">Il nous permet de prévoir la bonne échelle.</p>
+      <p class="recap-vide" data-recap-vide>Choisissez une prestation pour commencer.</p>
+      <dl class="recap-liste" data-recap hidden></dl>
+    </aside>
+  </div>
+</section>
+<section class="infos fond-zinc" id="coordonnees">
+  <div class="conteneur infos-grille">
+    <figure class="media infos-photo" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/contact-equipe-784.webp" srcset="/assets/images/contact-equipe-480.webp 480w, /assets/images/contact-equipe-640.webp 640w, /assets/images/contact-equipe-784.webp 784w" sizes="(max-width: 760px) 100vw, 32vw" alt="Un couvreur d&#39;Artisan Sandero montre la toiture d&#39;une maison avant le devis" width="784" height="980" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Nous joindre</h2>
+      <dl class="infos-liste" data-anime="cascade">
+        <div><dt>Téléphone</dt><dd><a href="tel:+33176292634">01 76 29 26 34</a></dd></div>
+        <div><dt>Horaires</dt><dd>Du lundi au samedi, de 8 h à 20 h. Fermé le dimanche.</dd></div>
+        <div><dt>Adresse</dt><dd>105 rue du Maréchal Foch, 95150 Taverny</dd></div>
+        <div><dt>Zone d&#39;intervention</dt><dd>Taverny, Saint-Leu-la-Forêt, Ermont, Eaubonne, Cormeilles-en-Parisis et alentour</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied fond-ardoise" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="96" height="48">
+      <p class="pied-nom"><span>Artisan</span> <span class="marque-b">Sandero</span></p>
+      <p>Couvreurs de père en fils à Taverny depuis 2006 : couverture, zinguerie, peinture, ravalement et charpente.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Atelier</p>
+      <p>105 rue du Maréchal Foch, 95150 Taverny<br><a href="tel:+33176292634">01 76 29 26 34</a></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Du lundi au samedi, de 8 h à 20 h. Fermé le dimanche.<br><span class="statut" data-statut aria-live="polite"></span></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/couverture" data-libelle="Couverture">Couverture</a></li><li><a href="/facades" data-libelle="Façades et peinture">Façades et peinture</a></li><li><a href="/zinguerie" data-libelle="Zinguerie et charpente">Zinguerie et charpente</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+    <p>© Artisan Sandero</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33176292634">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Devis gratuit</a>
+</div>
+</body>
+</html>

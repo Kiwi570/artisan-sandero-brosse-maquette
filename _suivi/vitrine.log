@@ -1,0 +1,42 @@
+favorites : /home/claude/artisan-sandero-maquette/_suivi/favoris.jpg (4 sur 22 favorites dans la bibliothèque)
+1. depannage-60-maquette  · 87/100 · clair et sombre alternés · même activité
+   Plombier électricien : clair, bleu et jaune, prix visibles, grandes photos, estimation.
+   https://depannage-60-maquette.vercel.app
+   Le moment : « Derrière le mur, deux réseaux » · ce qu'il y a derrière ou dessous · avance au défilement
+     Le visiteur fait se fissurer le mur en défilant : il laisse voir l'eau et l'électricité en schéma. Il comprend ce qui passe derrière ses murs, et ce que coûte chaque intervention : chaque appareil du schéma porte son prix. Il peut ensuite appeler ou demander son estimation.
+     images moments/depannage-60-maquette/reseaux-1.jpg, moments/depannage-60-maquette/reseaux-2.jpg · vidéo medias/depannage-60-maquette/reseaux-p720.mp4
+     accueil · ouverture : medias/depannage-60-maquette/debut-p1440.jpg
+     accueil · outil-interactif : medias/depannage-60-maquette/probleme-p1440.jpg
+     page prestations · ouverture : medias/depannage-60-maquette/prestations-tarifs-p1440.jpg
+     page decrivez-votre-besoin · outil-interactif : medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p1440.jpg
+2. agence-ae-maquette  · 87/100 · clair et sombre alternés · même activité, ambiance chaleureux
+   Architecte bioclimatique : crème et ocre, Newsreader, un soleil qu'on déplace en WebGL, maison bois en 3D qui se construit.
+   https://agence-ae-maquette.vercel.app
+   Le moment : « Le soleil à saisir » · la matière vivante · répond à la main
+     Le visiteur saisit le soleil et le fait glisser sur son arc : la photo de la maison change de lumière, de l'aube à la nuit, et l'ombre du titre tourne. Il comprend le sujet du cabinet dès la première seconde : l'architecture bioclimatique se dessine avec la course du soleil. Il peut ensuite suivre cette course dans toute la page, une heure par section.
+     images moments/agence-ae-maquette/debut-1.jpg, moments/agence-ae-maquette/debut-2.jpg · vidéo medias/agence-ae-maquette/debut-p720.mp4
+     accueil · ouverture : medias/agence-ae-maquette/debut-p1440.jpg
+     accueil · étapes : medias/agence-ae-maquette/maquette-p1440.jpg
+     page convictions · ouverture : medias/agence-ae-maquette/convictions-debut-p1440.jpg
+     page realisations · galerie : medias/agence-ae-maquette/realisations-tour-p1440.jpg
+3. nolanis-maquette  · 86/100 · clair
+   Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.
+   https://nolanis-maquette.vercel.app
+   Le moment : « Le repère de calage » · le geste · répond à la main
+     Le visiteur fait tourner le repère de calage de l'imprimeur : plus il tourne vite, plus la photo se décale en quatre couleurs, puis tout se cale. Il comprend le métier d'une agence qui imprime : quatre passages d'encre à caler au trait près. Il peut ensuite demander son devis.
+     images moments/nolanis-maquette/debut-1.jpg, moments/nolanis-maquette/debut-2.jpg · vidéo medias/nolanis-maquette/debut-p720.mp4
+     accueil · ouverture : medias/nolanis-maquette/debut-p1440.jpg
+     accueil · services : medias/nolanis-maquette/services-p1440.jpg
+     page formations · ouverture : medias/nolanis-maquette/formations-debut-p1440.jpg
+     page contact · outil-interactif : medias/nolanis-maquette/contact-devis-p1440.jpg
+4. skapelys-maquette  · 80/100 · clair et sombre alternés
+   Agence web : bleu nuit et jaune, net et efficace.
+   https://skapelys-maquette.vercel.app
+   Le moment : « Le site qui se construit » · le geste · joue tout seul
+     Le visiteur voit le site d'un client se construire dans une fenêtre de navigateur, sur un plan de chantier dont la grille se déforme. Il comprend ce que fait l'agence : un site monté pièce par pièce, comme un chantier. Il peut ensuite voir les offres et leurs prix (One Page 690 €, Sur mesure 990 €).
+     images moments/skapelys-maquette/ouverture-1.jpg
+     accueil · ouverture : medias/skapelys-maquette/ouverture-p1440.jpg
+     accueil · étapes : medias/skapelys-maquette/methode-p1440.jpg
+     page creation-site-web-bourg-en-bresse · ouverture : medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg
+     page refonte-site-internet-bourg-en-bresse · outil-interactif : medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg
+Le niveau visé sur tout le site, pas un modèle : ni leur idée, ni leur mise en page, ni la forme de leur moment.

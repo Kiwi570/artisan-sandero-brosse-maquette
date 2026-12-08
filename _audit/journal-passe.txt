@@ -1,0 +1,5 @@
+… fichiers
+  fait en 0 s
+
+Échecs : 0 · À regarder : 2 · Non lancé : 0
+Rapport : /home/claude/artisan-sandero-maquette/_audit/rapport/rapport.md (passe 20261208-105606-standard-partiel)

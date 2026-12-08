@@ -1,0 +1,489 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "bâtiment"
+ ],
+ "metier": "couvreur toiture zinguerie",
+ "besoin": [],
+ "ton": [
+  "chaleureux"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "artisan-sandero-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "depannage-60-maquette",
+   "client": "dépannage plomberie et électricité, rénovation, autour de Longueil-Sainte-Marie (Oise)",
+   "metier": "plombier électricien dépanneur",
+   "pourquoi": "Plombier électricien : clair, bleu et jaune, prix visibles, grandes photos, estimation.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 87,
+   "en_ligne": "https://depannage-60-maquette.vercel.app",
+   "moment": {
+    "nom": "Derrière le mur, deux réseaux",
+    "famille": "derriere-dessous",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur fait se fissurer le mur en défilant : il laisse voir l'eau et l'électricité en schéma.",
+    "comprend": "Il comprend ce qui passe derrière ses murs, et ce que coûte chaque intervention : chaque appareil du schéma porte son prix.",
+    "ensuite": "Il peut ensuite appeler ou demander son estimation.",
+    "mecanique": "section épinglée, mur découpé en morceaux masqués, schéma SVG dont les traits se dessinent",
+    "images": [
+     "moments/depannage-60-maquette/reseaux-1.jpg",
+     "moments/depannage-60-maquette/reseaux-2.jpg"
+    ],
+    "fiche": "sections/depannage-60-maquette/reseaux.json",
+    "video": "medias/depannage-60-maquette/reseaux-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "depannage-60-maquette/debut",
+     "note_section": 5,
+     "titre": "Fuite, panne, WC bouché ? On s’en occupe.",
+     "capture": "medias/depannage-60-maquette/debut-p1440.jpg",
+     "video": "medias/depannage-60-maquette/debut-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/debut.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "depannage-60-maquette/probleme",
+     "note_section": 5,
+     "titre": "Rallumez la lumière sur votre panne.",
+     "capture": "medias/depannage-60-maquette/probleme-p1440.jpg",
+     "video": "medias/depannage-60-maquette/probleme-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/probleme.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app"
+    },
+    {
+     "page": "prestations",
+     "role": "ouverture",
+     "id": "depannage-60-maquette/prestations-tarifs",
+     "note_section": 4,
+     "titre": "69 prestations,tarifs en clair.",
+     "capture": "medias/depannage-60-maquette/prestations-tarifs-p1440.jpg",
+     "video": null,
+     "fiche": "sections/depannage-60-maquette/prestations-tarifs.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app/prestations"
+    },
+    {
+     "page": "decrivez-votre-besoin",
+     "role": "outil-interactif",
+     "id": "depannage-60-maquette/decrivez-votre-besoin-questionnaire",
+     "note_section": 5,
+     "titre": "Qu’est-ce qui ne va pas ?",
+     "capture": "medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p1440.jpg",
+     "video": "medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/decrivez-votre-besoin-questionnaire.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app/decrivez-votre-besoin"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "depannage-60-maquette/debut",
+     "note_section": 5,
+     "titre": "Fuite, panne, WC bouché ? On s’en occupe.",
+     "capture": "medias/depannage-60-maquette/debut-p1440.jpg",
+     "video": "medias/depannage-60-maquette/debut-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/debut.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/depannage-60-maquette/reseaux-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/depannage-60-maquette/reseaux-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "prestations",
+     "role": "ouverture",
+     "id": "depannage-60-maquette/prestations-tarifs",
+     "note_section": 4,
+     "titre": "69 prestations,tarifs en clair.",
+     "capture": "medias/depannage-60-maquette/prestations-tarifs-p1440.jpg",
+     "video": null,
+     "fiche": "sections/depannage-60-maquette/prestations-tarifs.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app/prestations"
+    },
+    {
+     "page": "decrivez-votre-besoin",
+     "role": "outil-interactif",
+     "id": "depannage-60-maquette/decrivez-votre-besoin-questionnaire",
+     "note_section": 5,
+     "titre": "Qu’est-ce qui ne va pas ?",
+     "capture": "medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p1440.jpg",
+     "video": "medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/decrivez-votre-besoin-questionnaire.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app/decrivez-votre-besoin"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "agence-ae-maquette",
+   "client": "Architecte à Quimper, agence d'architecture environnementale (maisons neuves bois et paille, rénovation, locaux professionnels)",
+   "metier": "architecte",
+   "pourquoi": "Architecte bioclimatique : crème et ocre, Newsreader, un soleil qu'on déplace en WebGL, maison bois en 3D qui se construit.",
+   "proche": [
+    "même activité",
+    "ambiance chaleureux"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 87,
+   "en_ligne": "https://agence-ae-maquette.vercel.app",
+   "moment": {
+    "nom": "Le soleil à saisir",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur saisit le soleil et le fait glisser sur son arc : la photo de la maison change de lumière, de l'aube à la nuit, et l'ombre du titre tourne.",
+    "comprend": "Il comprend le sujet du cabinet dès la première seconde : l'architecture bioclimatique se dessine avec la course du soleil.",
+    "ensuite": "Il peut ensuite suivre cette course dans toute la page, une heure par section.",
+    "mecanique": "photo rééclairée en WebGL, soleil manipulable sur un arc, ombre du titre calculée",
+    "images": [
+     "moments/agence-ae-maquette/debut-1.jpg",
+     "moments/agence-ae-maquette/debut-2.jpg"
+    ],
+    "fiche": "sections/agence-ae-maquette/debut.json",
+    "video": "medias/agence-ae-maquette/debut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "agence-ae-maquette/debut",
+     "note_section": 5,
+     "titre": "Une architecture humaine, locale et engagée",
+     "capture": "medias/agence-ae-maquette/debut-p1440.jpg",
+     "video": "medias/agence-ae-maquette/debut-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/debut.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "agence-ae-maquette/maquette",
+     "note_section": 5,
+     "titre": "Une maison bois se monte en quatre temps",
+     "capture": "medias/agence-ae-maquette/maquette-p1440.jpg",
+     "video": "medias/agence-ae-maquette/maquette-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/maquette.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app"
+    },
+    {
+     "page": "convictions",
+     "role": "ouverture",
+     "id": "agence-ae-maquette/convictions-debut",
+     "note_section": 5,
+     "titre": "40 % des émissions de gaz à effet de serre viennent du bâtiment",
+     "capture": "medias/agence-ae-maquette/convictions-debut-p1440.jpg",
+     "video": "medias/agence-ae-maquette/convictions-debut-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/convictions-debut.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app/convictions"
+    },
+    {
+     "page": "realisations",
+     "role": "galerie",
+     "id": "agence-ae-maquette/realisations-tour",
+     "note_section": 5,
+     "titre": "Faites tourner les projets",
+     "capture": "medias/agence-ae-maquette/realisations-tour-p1440.jpg",
+     "video": "medias/agence-ae-maquette/realisations-tour-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/realisations-tour.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app/realisations"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "agence-ae-maquette/maquette",
+     "note_section": 5,
+     "titre": "Une maison bois se monte en quatre temps",
+     "capture": "medias/agence-ae-maquette/maquette-p1440.jpg",
+     "video": "medias/agence-ae-maquette/maquette-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/maquette.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/agence-ae-maquette/debut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/agence-ae-maquette/debut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "convictions",
+     "role": "ouverture",
+     "id": "agence-ae-maquette/convictions-debut",
+     "note_section": 5,
+     "titre": "40 % des émissions de gaz à effet de serre viennent du bâtiment",
+     "capture": "medias/agence-ae-maquette/convictions-debut-p1440.jpg",
+     "video": "medias/agence-ae-maquette/convictions-debut-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/convictions-debut.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app/convictions"
+    },
+    {
+     "page": "realisations",
+     "role": "galerie",
+     "id": "agence-ae-maquette/realisations-tour",
+     "note_section": 5,
+     "titre": "Faites tourner les projets",
+     "capture": "medias/agence-ae-maquette/realisations-tour-p1440.jpg",
+     "video": "medias/agence-ae-maquette/realisations-tour-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/realisations-tour.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app/realisations"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "nolanis-maquette",
+   "client": "Agence de communication visuelle à Strasbourg : print et web, espaces publicitaires, publipostage, photo et vidéo, objets publicitaires, sauvegarde en ligne, formation photo",
+   "metier": "agence de communication visuelle",
+   "pourquoi": "Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.",
+   "proche": [],
+   "lumiere": "clair",
+   "note_maquette": 86,
+   "en_ligne": "https://nolanis-maquette.vercel.app",
+   "moment": {
+    "nom": "Le repère de calage",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur fait tourner le repère de calage de l'imprimeur : plus il tourne vite, plus la photo se décale en quatre couleurs, puis tout se cale.",
+    "comprend": "Il comprend le métier d'une agence qui imprime : quatre passages d'encre à caler au trait près.",
+    "ensuite": "Il peut ensuite demander son devis.",
+    "mecanique": "objet à faire tourner avec élan (souris, doigt, clavier), décalage des quatre couches en WebGL ; module objet-a-faire-tourner",
+    "images": [
+     "moments/nolanis-maquette/debut-1.jpg",
+     "moments/nolanis-maquette/debut-2.jpg"
+    ],
+    "fiche": "sections/nolanis-maquette/debut.json",
+    "video": "medias/nolanis-maquette/debut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "nolanis-maquette/debut",
+     "note_section": 5,
+     "titre": "Votre agence de communication visuelle à Strasbourg",
+     "capture": "medias/nolanis-maquette/debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/nolanis-maquette/debut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/nolanis-maquette/debut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "skapelys-maquette",
+   "client": "agence web indépendante à Bourg-en-Bresse : création, refonte, référencement, maintenance et dépannage de sites WordPress pour artisans et commerçants",
+   "metier": "agence web",
+   "pourquoi": "Agence web : bleu nuit et jaune, net et efficace.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 80,
+   "en_ligne": "https://skapelys-maquette.vercel.app",
+   "moment": {
+    "nom": "Le site qui se construit",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "seul",
+    "voit": "Le visiteur voit le site d'un client se construire dans une fenêtre de navigateur, sur un plan de chantier dont la grille se déforme.",
+    "comprend": "Il comprend ce que fait l'agence : un site monté pièce par pièce, comme un chantier.",
+    "ensuite": "Il peut ensuite voir les offres et leurs prix (One Page 690 €, Sur mesure 990 €).",
+    "mecanique": "grille de plan en WebGL, fenêtre de navigateur dont les blocs se posent, réticule de chantier au pointeur",
+    "images": [
+     "moments/skapelys-maquette/ouverture-1.jpg"
+    ],
+    "fiche": "sections/skapelys-maquette/ouverture.json",
+    "video": null
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "skapelys-maquette/ouverture",
+     "note_section": 3,
+     "titre": "Agence web à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "skapelys-maquette/methode",
+     "note_section": 3,
+     "titre": "Comment se passe votre projet ?",
+     "capture": "medias/skapelys-maquette/methode-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/methode.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "page": "creation-site-web-bourg-en-bresse",
+     "role": "ouverture",
+     "id": "skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture",
+     "note_section": 3,
+     "titre": "Création de site internet à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/creation-site-web-bourg-en-bresse"
+    },
+    {
+     "page": "refonte-site-internet-bourg-en-bresse",
+     "role": "outil-interactif",
+     "id": "skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres",
+     "note_section": 4,
+     "titre": "Site vieillissant : ce que la refonte change.",
+     "capture": "medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/refonte-site-internet-bourg-en-bresse"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "skapelys-maquette/methode",
+     "note_section": 3,
+     "titre": "Comment se passe votre projet ?",
+     "capture": "medias/skapelys-maquette/methode-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/methode.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/skapelys-maquette/ouverture-1.jpg",
+     "legende": "le moment · 1/1"
+    },
+    {
+     "page": "creation-site-web-bourg-en-bresse",
+     "role": "ouverture",
+     "id": "skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture",
+     "note_section": 3,
+     "titre": "Création de site internet à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/creation-site-web-bourg-en-bresse"
+    },
+    {
+     "page": "refonte-site-internet-bourg-en-bresse",
+     "role": "outil-interactif",
+     "id": "skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres",
+     "note_section": 4,
+     "titre": "Site vieillissant : ce que la refonte change.",
+     "capture": "medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/refonte-site-internet-bourg-en-bresse"
+    }
+   ]
+  }
+ ]
+}
